@@ -3,13 +3,13 @@
   "page_title": "CHARACTER PROMPT",
   "page_subtitle": "A portrait of every detail.",
   "oscar_name": "OSCAR LINDELL",
+  "oscar_image": "/uploads/oscar-character.webp",
   "oscar_appearance": "adult man, black half slicked back hair, forehead visible, combed back hair, half of the hair slicked back, slightly messy back-swept bangs, back of the hair that covers the nape of the neck, black color short men's hair, revealed forehead, human, black eyes without light, sleepy and slightly droopy eyes, drowsy gaze, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, broad shoulders and muscular build, natural aegyo-sal, sexy and sly handsome man, a single dot beneath the right eye, half-lidded eyes",
   "oscar_clothes": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes",
   "edgar_name": "EDGAR WINSLOW",
-  "edgar_appearance": "sharp facial features, detailed hair, adult man, sleek hair, pale blond hair, ash-blond color short hair, full bangs that completely covers the forehead, human, black eyes without light, elegant and sultry upward gaze, straight cut bangs, straight hair, neatly cut bangs with a naturally tousled volume, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty man, extremely beautiful man, half-lidded eyes",
+  "edgar_image": "/uploads/edgar-character.webp",
+  "edgar_appearance": "sharp facial features, detailed hair, adult man, sleek hair, pale blond hair, ash-blond color short hair, 2::full bangs that completely covers the forehead::, human, black eyes without light, elegant and sultry upward gaze, straight cut bangs, straight hair, neatly cut bangs with a naturally tousled volume, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty man, extremely beautiful man, half-lidded eyes",
   "edgar_clothes": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes",
   "edgar_negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle",
-  "oscar_image": "uploads/oscar-character.webp",
-  "edgar_image": "uploads/edgar-character.webp",
   "footer": "CHARACTERS WRITTEN IN GOLD AND STARDUST"
 }
