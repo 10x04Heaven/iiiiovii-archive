@@ -1,4 +1,4 @@
-KOI's WORLD — 업데이트 패키지
+IIIIOVII's WORLD — 업데이트 패키지
 
 포함 파일
 - index.html : 메인 페이지. 배경의 움직이는 별가루 효과를 복구했고 ABOUT ME / MY DREAM 메뉴를 실제 페이지로 연결합니다.
