@@ -5,19 +5,199 @@
       "title": "SERAPHIX",
       "name": "캐리온",
       "cut": "diamond",
-      "color": "platinum"
+      "color": "blackdiamond"
+    },
+    {
+      "title": "SERAPHIX",
+      "name": "디비언트",
+      "cut": "diamond",
+      "color": "rosequartz"
     },
     {
       "title": "제타 @피클님",
       "name": "박호재",
       "cut": "emerald",
-      "color": "emerald"
+      "color": "grayspinel"
     },
     {
       "title": "THEMIS",
       "name": "코스모스",
       "cut": "heart",
       "color": "amethyst"
+    },
+    {
+      "title": "서울에 용이 너무 많아",
+      "name": "백려",
+      "cut": "cushion",
+      "color": "spinel"
+    },
+    {
+      "title": "자나깨나 심연문 주의!",
+      "name": "블레이",
+      "cut": "marquise",
+      "color": "morganite"
+    },
+    {
+      "title": "자나깨나 심연문 주의!",
+      "name": "엘리오",
+      "cut": "marquise",
+      "color": "tanzanite"
+    },
+    {
+      "title": "ARCH",
+      "name": "벤스",
+      "cut": "asscher",
+      "color": "moonstone"
+    },
+    {
+      "title": "ARCH",
+      "name": "아모레",
+      "cut": "asscher",
+      "color": "mintberyl"
+    },
+    {
+      "title": "FEARLESS",
+      "name": "아모레",
+      "cut": "briolette",
+      "color": "olive"
+    },
+    {
+      "title": "소년만화 주인공의 각성을 위해 죽어줘!",
+      "name": "키리사마 카가리",
+      "cut": "shield",
+      "color": "tsavorite"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "이달비",
+      "cut": "rose",
+      "color": "londonblue"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "오광희",
+      "cut": "rose",
+      "color": "cognac"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "이강현",
+      "cut": "rose",
+      "color": "iolite"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "곽율",
+      "cut": "rose",
+      "color": "honey"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "한마음",
+      "cut": "rose",
+      "color": "burgundy"
+    },
+    {
+      "title": "괴수토벌부대",
+      "name": "윤유연",
+      "cut": "rose",
+      "color": "amber"
+    },
+    {
+      "title": "아스란",
+      "name": "강이준",
+      "cut": "halfmoon",
+      "color": "peridot"
+    },
+    {
+      "title": "아스란",
+      "name": "서주오",
+      "cut": "halfmoon",
+      "color": "plum"
+    },
+    {
+      "title": "아스란",
+      "name": "권이태",
+      "cut": "halfmoon",
+      "color": "smokyquartz"
+    },
+    {
+      "title": "아스란",
+      "name": "차현재",
+      "cut": "halfmoon",
+      "color": "ivory"
+    },
+    {
+      "title": "아스란",
+      "name": "강이현",
+      "cut": "halfmoon",
+      "color": "alexandrite"
+    },
+    {
+      "title": "데드라인: 까불면 죽는다",
+      "name": "이반 템페스트",
+      "cut": "radiant",
+      "color": "aquamarine"
+    },
+    {
+      "title": "제타 @kiki2288님",
+      "name": "기사 룩",
+      "cut": "kite",
+      "color": "jade"
+    },
+    {
+      "title": "제타 @해님",
+      "name": "라니르",
+      "cut": "pear",
+      "color": "peachsapphire"
+    },
+    {
+      "title": "제타 @칠팔님",
+      "name": "한지호",
+      "cut": "baguette",
+      "color": "malachite"
+    },
+    {
+      "title": "크랙 @남캐짭짭님",
+      "name": "비아",
+      "cut": "cabochon",
+      "color": "paraiba"
+    },
+    {
+      "title": "넥서스 재단",
+      "name": "제로",
+      "cut": "briolette",
+      "color": "rosegold"
+    },
+    {
+      "title": "S급 판정 다시 해주세요!",
+      "name": "이사야",
+      "cut": "round",
+      "color": "imperialtopaz"
+    },
+    {
+      "title": "블루페어리",
+      "name": "바코드",
+      "cut": "star",
+      "color": "mintberyl"
+    },
+    {
+      "title": "신세계",
+      "name": "도희",
+      "cut": "cushion",
+      "color": "lilac"
+    },
+    {
+      "title": "서린대 교차점",
+      "name": "안한겸",
+      "cut": "flower",
+      "color": "aurora"
+    },
+    {
+      "title": "FILTHY HYMN",
+      "name": "셰인",
+      "cut": "gemflower",
+      "color": "rainbow"
     }
   ]
 }
