@@ -142,7 +142,7 @@
     }
     .menu {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 12px;
     }
     .menu a {
@@ -181,6 +181,7 @@
     }
     .menu a:hover::before { left: 130%; }
     .menu a span { position: relative; z-index: 1; }
+    .menu a.consideration span { letter-spacing: .10em; }
     .footnote {
       margin-top: 34px;
       color: rgba(244,223,173,.57);
@@ -206,13 +207,35 @@
       75% { opacity: .55; }
       100% { transform: translateY(-110vh) scale(1.15) rotate(110deg); opacity: 0; }
     }
-    @media (max-width: 720px) {
-      .menu { grid-template-columns: repeat(2, 1fr); }
-      .frame { padding: 38px 22px; }
+    @media (max-width: 800px) {
+      .scene { padding: 40px 15px; }
+      .frame { padding: 38px 16px; outline-offset: 6px; }
       .subtitle { margin-bottom: 28px; }
+      .menu {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 10px 8px;
+      }
+      .menu a {
+        grid-column: span 2;
+        min-width: 0;
+        min-height: 70px;
+        padding: 11px 4px;
+        font-size: clamp(9px, 2.3vw, 12px);
+        letter-spacing: .055em;
+      }
+      .menu a:nth-child(4) { grid-column: 2 / span 2; }
+      .menu a:nth-child(5) { grid-column: 4 / span 2; }
+      .menu a.consideration span {
+        font-size: clamp(8px, 2.2vw, 12px);
+        letter-spacing: .025em;
+      }
     }
     @media (max-width: 380px) {
-      .menu { grid-template-columns: 1fr; }
+      .scene { padding: 32px 12px; }
+      .frame { padding: 34px 12px; outline-offset: 5px; }
+      .menu { gap: 8px 6px; }
+      .menu a { min-height: 64px; padding: 9px 3px; letter-spacing: .025em; }
+      .menu a.consideration span { letter-spacing: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
@@ -231,6 +254,7 @@
         <a href="my-dream.html" data-page="MY DREAM"><span>MY DREAM</span></a>
         <a href="character-prompt.html" data-page="CHARACTER PROMPT"><span>CHARACTER<br>PROMPT</span></a>
         <a href="koi-plot.html" data-page="IIIIOVII's PLOT"><span>IIIIOVII's PLOT</span></a>
+        <a class="consideration" href="consideration-list.html" data-page="CONSIDERATION LIST"><span>CONSIDERATION<br>LIST</span></a>
       </nav>
       <div class="footnote">✦ &nbsp; EST. IN A WORLD OF WONDER &nbsp; ✦</div>
     </section>
