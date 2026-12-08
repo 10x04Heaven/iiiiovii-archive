@@ -96,3 +96,107 @@ content:
                 - { value: blue, label: 미드나이트 블루 }
                 - { value: black, label: 앤티크 블랙 }
                 - { value: rose, label: 더스티 로즈 }
+
+  - name: consideration-list
+    label: CONSIDERATION LIST (보석 진열장)
+    type: file
+    path: data/consideration-list.json
+    format: json
+    fields:
+      - name: notice
+        label: 상단 안내 문구
+        type: text
+      - name: jewels
+        label: 보석 목록
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 제목 (보석 위), type: string, required: true }
+          - { name: name, label: 이름 (보석 아래), type: string, required: true }
+          - name: cut
+            label: 보석 모양
+            type: select
+            options:
+              values:
+                - { value: diamond, label: "다이아몬드컷" }
+                - { value: heart, label: "하트컷" }
+                - { value: round, label: "라운드컷" }
+                - { value: oval, label: "오벌컷" }
+                - { value: pear, label: "페어컷" }
+                - { value: emerald, label: "에메랄드컷" }
+                - { value: princess, label: "프린세스컷" }
+                - { value: marquise, label: "마퀴즈컷" }
+                - { value: cushion, label: "쿠션컷" }
+                - { value: asscher, label: "아셔컷" }
+                - { value: trillion, label: "트릴리언컷" }
+                - { value: hexagon, label: "헥사곤컷" }
+                - { value: star, label: "별컷" }
+                - { value: radiant, label: "래디언트컷" }
+                - { value: baguette, label: "바게트컷" }
+                - { value: kite, label: "카이트컷" }
+                - { value: shield, label: "쉴드컷" }
+                - { value: halfmoon, label: "반달컷" }
+                - { value: rose, label: "로즈컷" }
+                - { value: cabochon, label: "캐보션컷" }
+                - { value: briolette, label: "브리올레컷" }
+                - { value: butterfly, label: "나비컷" }
+                - { value: crescent, label: "초승달컷" }
+                - { value: flower, label: "꽃잎컷" }
+                - { value: gemflower, label: "보석꽃" }
+          - name: color
+            label: 보석 색상
+            type: select
+            options:
+              values:
+                - { value: ruby, label: "루비" }
+                - { value: garnet, label: "가넷" }
+                - { value: burgundy, label: "버건디" }
+                - { value: spinel, label: "스피넬" }
+                - { value: rosequartz, label: "로즈쿼츠" }
+                - { value: morganite, label: "모거나이트" }
+                - { value: peachsapphire, label: "피치 사파이어" }
+                - { value: padparadscha, label: "파파라차" }
+                - { value: bluesapphire, label: "블루 사파이어" }
+                - { value: aquamarine, label: "아쿠아마린" }
+                - { value: bluetopaz, label: "블루 토파즈" }
+                - { value: iolite, label: "아이올라이트" }
+                - { value: tanzanite, label: "탄자나이트" }
+                - { value: paraiba, label: "파라이바" }
+                - { value: turquoise, label: "터쿼이즈" }
+                - { value: londonblue, label: "런던 블루" }
+                - { value: emerald, label: "에메랄드" }
+                - { value: peridot, label: "페리도트" }
+                - { value: jade, label: "제이드" }
+                - { value: malachite, label: "말라카이트" }
+                - { value: greensapphire, label: "그린 사파이어" }
+                - { value: mintberyl, label: "민트 베릴" }
+                - { value: tsavorite, label: "차보라이트" }
+                - { value: olive, label: "올리브" }
+                - { value: amethyst, label: "자수정" }
+                - { value: lavender, label: "라벤더" }
+                - { value: purplesapphire, label: "퍼플 사파이어" }
+                - { value: kunzite, label: "쿤자이트" }
+                - { value: plum, label: "플럼" }
+                - { value: violet, label: "바이올렛" }
+                - { value: lilac, label: "라일락" }
+                - { value: indigo, label: "인디고" }
+                - { value: citrine, label: "시트린" }
+                - { value: champagne, label: "샴페인 골드" }
+                - { value: amber, label: "앰버" }
+                - { value: imperialtopaz, label: "임페리얼 토파즈" }
+                - { value: honey, label: "허니" }
+                - { value: smokyquartz, label: "스모키 쿼츠" }
+                - { value: cognac, label: "코냑" }
+                - { value: rosegold, label: "로즈 골드" }
+                - { value: diamond, label: "다이아몬드" }
+                - { value: platinum, label: "백금" }
+                - { value: moonstone, label: "문스톤" }
+                - { value: whitepearl, label: "화이트 펄" }
+                - { value: onyx, label: "오닉스" }
+                - { value: blackdiamond, label: "블랙 다이아몬드" }
+                - { value: grayspinel, label: "그레이 스피넬" }
+                - { value: ivory, label: "아이보리" }
+                - { value: opal, label: "오팔" }
+                - { value: aurora, label: "오로라" }
+                - { value: alexandrite, label: "알렉산드라이트" }
+                - { value: rainbow, label: "미스틱 레인보우" }
