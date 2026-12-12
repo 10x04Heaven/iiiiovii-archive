@@ -3,12 +3,12 @@
   "page_title": "MY DREAM",
   "page_subtitle": "나의 가장 소중한 이야기.",
   "start_date": "2026-11-20",
-  "oscar_image": "uploads/oscar-lindell.webp",
-  "edgar_image": "uploads/edgar-winslow.webp",
-  "love_phrase": "You son of a I love",
-  "footer": "A LOVE THAT GLOWS BEYOND THE STARS",
   "oscar_first": "OSCAR",
   "oscar_last": "LINDELL",
+  "oscar_image": "/uploads/NAI_20261213_010749_1697028238_1.png",
   "edgar_first": "EDGAR",
-  "edgar_last": "WINSLOW"
+  "edgar_last": "WINSLOW",
+  "edgar_image": "/uploads/NAI_20261213_010842_2247291089_1.png",
+  "love_phrase": "You son of a I love",
+  "footer": "A LOVE THAT GLOWS BEYOND THE STARS"
 }
