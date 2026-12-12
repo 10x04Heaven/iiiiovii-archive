@@ -100,11 +100,11 @@ footer{text-align:center;margin-top:55px;color:#c5a97999;font:10px Marcellus,ser
 </main>
 <script>
 (async()=>{
- const fallback={"eyebrow": "A LOVE WRITTEN IN THE STARS", "page_title": "MY DREAM", "page_subtitle": "나의 가장 소중한 이야기.", "start_date": "2026-11-20", "oscar_image": "./uploads/oscar-lindell.webp", "edgar_image": "./uploads/edgar-winslow.webp", "love_phrase": "You son of a I love", "footer": "A LOVE THAT GLOWS BEYOND THE STARS", "oscar_first": "OSCAR", "oscar_last": "LINDELL", "edgar_first": "EDGAR", "edgar_last": "WINSLOW"};
+ const fallback={"eyebrow": "A LOVE WRITTEN IN THE STARS", "page_title": "MY DREAM", "page_subtitle": "나의 가장 소중한 이야기.", "start_date": "2026-11-20", "oscar_image": "./uploads/oscar-lindell.png", "edgar_image": "./uploads/edgar-winslow.png", "love_phrase": "You son of a I love", "footer": "A LOVE THAT GLOWS BEYOND THE STARS", "oscar_first": "OSCAR", "oscar_last": "LINDELL", "edgar_first": "EDGAR", "edgar_last": "WINSLOW"};
  let d=fallback;
- try{const r=await fetch("./data/my-dream.json");if(r.ok)d={...fallback,...await r.json()}}catch(e){}
+ try{const r=await fetch("./data/my-dream.json",{cache:"no-cache"});if(r.ok)d={...fallback,...await r.json()}}catch(e){}
  for(const k of [ "eyebrow","page_title","page_subtitle","oscar_first","oscar_last","edgar_first","edgar_last","love_phrase","footer"]){const el=document.getElementById(k);if(el&&d[k])el.textContent=d[k]}
- for(const [key,id] of [["oscar_image","oscar-image"],["edgar_image","edgar-image"]]){if(d[key]){const img=document.getElementById(id);img.src=d[key];img.addEventListener("error",()=>{img.style.display="none"})}}
+ for(const [key,id] of [["oscar_image","oscar-image"],["edgar_image","edgar-image"]]){if(d[key]){const img=document.getElementById(id);const placeholder=img.nextElementSibling;img.onload=()=>{img.style.display="block";placeholder.style.display="none"};img.onerror=()=>{img.style.display="none";placeholder.style.display="flex"};const path=String(d[key]).trim();try{img.src=new URL(path.startsWith("/uploads/")?"."+path:path,document.baseURI).href}catch(e){img.onerror()}}}
  const [y,m,day]=d.start_date.split("-").map(Number);
  const start=new Date(y,m-1,day);const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
  const count=Math.max(1,Math.floor((today-start)/86400000)+1);
