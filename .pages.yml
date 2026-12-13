@@ -68,6 +68,17 @@ content:
       - { name: footer, label: 하단 문구, type: string }
 
 
+  - name: owner-character
+    label: OWNER CHARACTER 페이지
+    type: file
+    path: data/owner-character.json
+    format: json
+    fields:
+      - { name: page_title, label: 페이지 제목, type: string }
+      - { name: character_image, label: 오너 캐릭터 사진, type: image }
+      - { name: appearance, label: 외형 프롬프트, type: text }
+      - { name: clothing, label: 의상 프롬프트, type: text }
+
   - name: koi-plot
     label: KOI's PLOT 서재
     type: file
