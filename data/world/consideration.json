@@ -4,11 +4,6 @@
   "notice": "아래 드림을 메인/서브로 하시는 분과는 연결하지 않습니다.",
   "entries": [
     {
-      "name": "캐리온",
-      "category": "SERAPHIX",
-      "gem": "burgundy"
-    },
-    {
       "name": "벤스",
       "category": "ARCH",
       "gem": "platinum"
@@ -82,6 +77,11 @@
       "name": "강이현",
       "category": "아스란",
       "gem": "black"
+    },
+    {
+      "name": "캐리온",
+      "category": "SERAPHIX",
+      "gem": "burgundy"
     },
     {
       "name": "키리사마 카가리",
