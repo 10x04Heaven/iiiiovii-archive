@@ -10,8 +10,7 @@
       "image": "/uploads/world-character-woojoo.webp",
       "alt": "우주원 일러스트",
       "appearance": "sharp facial features, detailed hair, 1 boy, platinum blond hair, human, crimson red eyes without light, elegant and sultry upward gaze, distinct facial features, bright and clear skin, long blond eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty boy, extremely beautiful boy, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead, 2::black eye patch on right eye::",
-      "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots",
-      "negative": ""
+      "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
     },
     {
       "name": "OSCAR LINDELL",
@@ -20,8 +19,7 @@
       "image": "/uploads/world-character-oscar.webp",
       "alt": "OSCAR LINDELL 일러스트",
       "appearance": "adult man, black half slicked back hair, forehead visible, combed back hair, half of the hair slicked back, slightly messy back-swept bangs, back of the hair that covers the nape of the neck, black color short men's hair, revealed forehead, human, black eyes without light, sleepy and slightly droopy eyes, drowsy gaze, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, broad shoulders and muscular build, natural aegyo-sal, sexy and sly handsome man, a single dot beneath the right eye, half-lidded eyes",
-      "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes",
-      "negative": ""
+      "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes"
     },
     {
       "name": "EDGAR WINSLOW",
@@ -35,7 +33,6 @@
     },
     {
       "name": "슈 (남성 ver.)",
-      "role": "",
       "featured": false,
       "image": "/uploads/world-character-shu-male.webp",
       "alt": "슈 (남성 ver.) 일러스트",
@@ -45,13 +42,30 @@
     },
     {
       "name": "슈 (여성 ver.)",
-      "role": "",
       "featured": false,
       "image": "/uploads/world-character-shu-female.webp",
       "alt": "슈 (여성 ver.) 일러스트",
       "appearance": "solo, 1 girl, cute pretty girl, 15 years old, youth, young girl, light pink fluffy hair, bangs covering the entire forehead, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, large breasts, curvy thighs, 1.4::drill hair, long ringlet curls::, twin drills, large spiral curls, defined corkscrew curls, neatly arranged curls, symmetrical ringlets, voluminous curls",
       "clothing": "1.5::sweet lolita fashion::, elaborate strawberry shortcake themed lolita dress, strawberry and whipped cream motif, pastel strawberry pink and ivory color scheme, ivory blouse, peter pan collar, short puff sleeves, delicate lace sleeve cuffs, strawberry-shaped buttons, fitted dress bodice, decorative ribbon lacing, ruby strawberry brooch, embroidered strawberries, tiny white strawberry blossom embroidery, scalloped lace trim, voluminous knee-length bell-shaped skirt, layered petticoat, multiple tiers of ivory ruffles resembling whipped cream, intricate floral lace, strawberry-patterned skirt hem, large crimson satin waist bow, delicate draped pearl chains, ribbon back bow, long flowing ribbon tails, pink lolita bonnet, frilled ivory lace bonnet trim, miniature strawberry ornaments, red satin bonnet ribbons tied under chin, strawberry-shaped earrings, delicate pearl necklace, frilled lace wrist cuffs, miniature strawberry charms, white knee-high socks with strawberry embroidery, lace-trimmed socks, ivory mary jane shoes, red satin shoe bows, golden heart-shaped buckles, scalloped shoe trim, strawberry shortcake shaped handbag, intricate embroidery, luxurious satin ribbons, delicate pearl embellishments, ornate confectionery-inspired fashion, elegant antique doll fashion, coordinated outfit",
       "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, maid outfit, maid apron, lingerie, swimsuit, leotard, revealing clothes, bare shoulders, cleavage, mini skirt, narrow skirt, flat skirt, plain dress, simple dress, cheap costume, oversized strawberry print, plastic accessories, messy ruffles, mismatched accessories"
+    },
+    {
+      "name": "유우 (남성 ver.)",
+      "featured": false,
+      "image": "/uploads/world-character-youu-male.webp",
+      "alt": "유우 (남성 ver.) 일러스트",
+      "appearance": "solo, 1 boy, cute pretty boy, light pink fluffy hair, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, slender fragile body, 2::full bangs that completely covers the forehead::",
+      "clothing": "sweet ouji fashion, prince lolita fashion, peach-themed outfit, pastel peach pink and ivory color scheme, ivory blouse, puff sleeves, peter pan collar, frilled cuffs, peach pink double-breasted waistcoat, pearl buttons, peach embroidery, high-waisted pumpkin shorts, puffy shorts, lace trim, pastel green bowtie, peach-shaped brooch, peach pink beret, green leaf ornament, ivory knee socks, small ribbon on socks, brown mary jane shoes, round-toe shoes, peach-shaped shoulder bag, fully clothed, cute and elegant",
+      "negative": " revealing clothes, exposed chest, bare midriff, underwear, lingerie, mature face, adult appearance, muscular male, broad shoulders, beard, facial hair, masculine jawline, high heels, dark colors, gothic outfit, bad anatomy, bad hands, extra fingers, extra limbs, malformed limbs, asymmetrical clothes, messy frills, distorted accessories, lowres, blurry, no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
+    },
+    {
+      "name": "유우 (여성 ver.)",
+      "featured": false,
+      "image": "/uploads/world-character-youu-female.webp",
+      "alt": "유우 (여성 ver.) 일러스트",
+      "appearance": "solo, 1 girl, cute pretty girl, 15 years old, youth, young girl, light pink fluffy hair, bangs covering the entire forehead, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, large breasts, curvy thighs, curly mid length hair, wavy hair",
+      "clothing": "sweet lolita fashion, peach-themed dress, pastel peach pink and ivory color scheme, ivory blouse, puff sleeves, peter pan collar, frilled collar, lace cuffs, peach pink jumper skirt, knee-length dress, bell-shaped skirt, petticoat, layered ruffles, scalloped hem, ivory lace trim, peach fruit print, peach blossom embroidery, pastel green waist bow, pearl buttons, peach-shaped brooch, frilled bonnet, green leaf ornaments, peach blossom hair ornament, white lace knee socks, peach pink mary jane shoes, round-toe shoes, peach-shaped handbag, fully clothed, cute and elegant, full body",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealing clothes, cleavage, exposed shoulders, bare midriff, underwear, lingerie, transparent clothes, short skirt, miniskirt, mature face, adult appearance, heavy makeup, high heels, tight dress, bodycon dress, dark colors, gothic outfit, bad anatomy, bad hands, extra fingers, extra limbs, malformed limbs, asymmetrical clothes, messy frills, distorted accessories, lowres, blurry"
     }
   ]
 }
