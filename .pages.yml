@@ -1,213 +1,432 @@
 media:
   input: uploads
   output: /uploads
-
 content:
-  - name: about
-    label: ABOUT ME 페이지
-    type: file
-    path: data/about.json
-    format: json
+- name: home
+  label: 01 HOME · 표지
+  type: file
+  path: data/world/home.json
+  format: json
+  fields:
+  - name: site_name
+    label: 홈페이지 이름
+    type: string
+    required: true
+  - name: title_first
+    label: 표지 제목 첫 줄
+    type: string
+    required: true
+  - name: title_second
+    label: 표지 제목 두 번째 줄
+    type: string
+  - name: greeting
+    label: 메인 인사 문구
+    type: string
+  - name: cover_image
+    label: 표지 일러스트
+    type: image
+    required: true
+  - name: cover_alt
+    label: 표지 설명 (접근성)
+    type: string
+  - name: gem_image
+    label: 표지 하트 보석
+    type: image
+    required: true
+- name: about
+  label: 02 ABOUT ME · 자기소개
+  type: file
+  path: data/world/about.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: profile_image
+    label: 프로필 사진
+    type: image
+    required: true
+  - name: profile_alt
+    label: 프로필 설명 (접근성)
+    type: string
+  - name: gem_image
+    label: 프로필 하트 보석
+    type: image
+    required: true
+  - name: name
+    label: 표시할 이름
+    type: string
+    required: true
+  - name: tagline
+    label: 이름 하단 문구
+    type: string
+  - name: personal_heading
+    label: 자기소개 제목
+    type: string
+  - name: personal_record
+    label: 자기소개
+    type: text
+  - name: tendencies_heading
+    label: 성향 제목
+    type: string
+  - name: my_tendencies
+    label: 성향
+    type: text
+  - name: love_heading
+    label: LOVE 제목
+    type: string
+  - name: love_list
+    label: 좋아하는 것
+    type: text
+  - name: hate_heading
+    label: HATE 제목
+    type: string
+  - name: hate_list
+    label: 싫어하는 것
+    type: text
+  - name: connect_heading
+    label: SNS 제목
+    type: string
+  - name: connect_intro
+    label: SNS 안내 문구
+    type: string
+  - name: links
+    label: SNS 링크 추가 / 정렬
+    type: object
+    list: true
     fields:
-      - { name: eyebrow, label: 상단 작은 문구, type: string }
-      - { name: page_title, label: 페이지 제목, type: string }
-      - { name: page_subtitle, label: 페이지 부제목, type: string }
-      - { name: greeting, label: 인사말, type: string }
-      - { name: tagline, label: 인사말 아래 문구, type: string }
-      - { name: personal_record, label: PERSONAL RECORD 내용, type: text }
-      - { name: my_tendencies, label: MY TENDENCIES 내용, type: text }
-      - { name: love_list, label: LOVE 목록, type: text }
-      - { name: hate_list, label: HATE 목록, type: text }
-      - { name: connect_intro, label: CONNECT ME 안내 문구, type: string }
-      - { name: link_one_initial, label: 첫 번째 링크 이니셜, type: string }
-      - { name: link_one_title, label: 첫 번째 링크 이름, type: string }
-      - { name: link_one_url, label: 첫 번째 링크 주소, type: string }
-      - { name: link_two_initial, label: 두 번째 링크 이니셜, type: string }
-      - { name: link_two_title, label: 두 번째 링크 이름, type: string }
-      - { name: link_two_url, label: 두 번째 링크 주소, type: string }
-      - { name: profile_image, label: 프로필 사진, type: image }
-      - { name: footer, label: 하단 문구, type: string }
-
-  - name: my-dream
-    label: MY DREAM 페이지
-    type: file
-    path: data/my-dream.json
-    format: json
+    - name: initial
+      label: 작은 표시 글자
+      type: string
+    - name: title
+      label: 링크 이름
+      type: string
+      required: true
+    - name: url
+      label: 연결 URL
+      type: string
+      required: true
+  - name: footer
+    label: 하단 문구
+    type: string
+- name: characters
+  label: 03 CHARACTERS · 캐릭터
+  type: file
+  path: data/world/characters.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: prompt_button
+    label: 프롬프트 버튼 이름
+    type: string
+  - name: characters
+    label: 캐릭터 추가 / 정렬
+    type: object
+    list: true
     fields:
-      - { name: eyebrow, label: 상단 작은 문구, type: string }
-      - { name: page_title, label: 페이지 제목, type: string }
-      - { name: page_subtitle, label: 페이지 부제목, type: string }
-      - { name: start_date, label: 시작 날짜 YYYY-MM-DD, type: string }
-      - { name: oscar_first, label: 첫 번째 이름 (OSCAR), type: string }
-      - { name: oscar_last, label: 첫 번째 성 (LINDELL), type: string }
-      - { name: oscar_image, label: 첫 번째 인물 사진, type: image }
-      - { name: edgar_first, label: 두 번째 이름 (EDGAR), type: string }
-      - { name: edgar_last, label: 두 번째 성 (WINSLOW), type: string }
-      - { name: edgar_image, label: 두 번째 인물 사진, type: image }
-      - { name: love_phrase, label: 하단 문구, type: string }
-      - { name: footer, label: 하단 작은 문구, type: string }
-
-  - name: character-prompt
-    label: CHARACTER PROMPT 페이지
-    type: file
-    path: data/character-prompt.json
-    format: json
+    - name: name
+      label: 캐릭터 이름
+      type: string
+      required: true
+    - name: role
+      label: 캐릭터 분류 (선택)
+      type: string
+    - name: featured
+      label: 대표 오너 캐릭터 가로형 카드
+      type: boolean
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+    - name: appearance
+      label: 외형 프롬프트
+      type: text
+    - name: clothing
+      label: 의상 프롬프트
+      type: text
+    - name: negative
+      label: 네거티브 프롬프트
+      type: text
+- name: dream
+  label: 04 MY DREAM · 드림
+  type: file
+  path: data/world/dream.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: start_date
+    label: 디데이 시작 날짜 (YYYY-MM-DD)
+    type: string
+    required: true
+  - name: gem_image
+    label: 디데이 상단 하트 보석
+    type: image
+    required: true
+  - name: portraits
+    label: 대표 캐릭터 사진
+    type: object
+    list: true
     fields:
-      - { name: eyebrow, label: 상단 작은 문구, type: string }
-      - { name: page_title, label: 페이지 제목, type: string }
-      - { name: page_subtitle, label: 페이지 부제목, type: string }
-      - { name: oscar_name, label: 오스카 이름, type: string }
-      - { name: oscar_image, label: 오스카 사진 (추후 추가), type: image }
-      - { name: oscar_appearance, label: 오스카 외형 프롬프트, type: text }
-      - { name: oscar_clothes, label: 오스카 의상 프롬프트, type: text }
-      - { name: edgar_name, label: 에드가 이름, type: string }
-      - { name: edgar_image, label: 에드가 사진 (추후 추가), type: image }
-      - { name: edgar_appearance, label: 에드가 외형 프롬프트, type: text }
-      - { name: edgar_clothes, label: 에드가 의상 프롬프트, type: text }
-      - { name: edgar_negative, label: 에드가 필수 네거티브 프롬프트, type: text }
-      - { name: footer, label: 하단 문구, type: string }
-
-
-  - name: owner-character
-    label: OWNER CHARACTER 페이지
-    type: file
-    path: data/owner-character.json
-    format: json
+    - name: first_name
+      label: 이름 첫 줄
+      type: string
+      required: true
+    - name: last_name
+      label: 이름 둘째 줄
+      type: string
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+  - name: feature_image
+    label: 메인 커플 일러스트
+    type: image
+    required: true
+  - name: feature_alt
+    label: 메인 사진 설명 (접근성)
+    type: string
+  - name: quote
+    label: 드림 소개 문구 (줄바꿈 가능)
+    type: text
+  - name: love_phrase
+    label: 영문 사랑 문구
+    type: string
+  - name: album_title
+    label: 앨범 제목
+    type: string
+  - name: singles
+    label: 개인 앨범 사진 추가 / 정렬
+    type: object
+    list: true
     fields:
-      - { name: page_title, label: 페이지 제목, type: string }
-      - { name: character_image, label: 오너 캐릭터 사진, type: image }
-      - { name: appearance, label: 외형 프롬프트, type: text }
-      - { name: clothing, label: 의상 프롬프트, type: text }
-
-  - name: koi-plot
-    label: KOI's PLOT 서재
-    type: file
-    path: data/koi-plot.json
-    format: json
+    - name: name
+      label: 이름 / 캡션
+      type: string
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+  - name: couples
+    label: 커플 사진 추가 / 정렬
+    type: object
+    list: true
     fields:
-      - name: books
-        label: 책 목록
-        type: object
-        list: true
-        fields:
-          - { name: title, label: 책 제목, type: string, required: true }
-          - { name: description, label: 소개 문구, type: text }
-          - { name: url, label: 플롯 링크, type: string, required: true }
-          - name: color
-            label: 책 색상
-            type: select
-            options:
-              values:
-                - { value: auto, label: 자동 배정 }
-                - { value: platinum, label: 백금색 }
-                - { value: gold, label: 금색 }
-                - { value: ivory, label: 아이보리 }
-                - { value: burgundy, label: 버건디 }
-                - { value: emerald, label: 에메랄드 }
-                - { value: blue, label: 미드나이트 블루 }
-                - { value: black, label: 앤티크 블랙 }
-                - { value: rose, label: 더스티 로즈 }
-
-  - name: consideration-list
-    label: CONSIDERATION LIST (보석 진열장)
-    type: file
-    path: data/consideration-list.json
-    format: json
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+  - name: footer
+    label: 하단 문구
+    type: string
+- name: lovers
+  label: 05 LOVERS · 정실들
+  type: file
+  path: data/world/lovers.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: main_image
+    label: 메인 커플 일러스트 (대사 없음)
+    type: image
+    required: true
+  - name: main_alt
+    label: 메인 사진 설명 (접근성)
+    type: string
+  - name: characters
+    label: 캐릭터 및 오너
+    type: object
+    list: true
     fields:
-      - name: notice
-        label: 상단 안내 문구
+    - name: name
+      label: 캐릭터 이름
+      type: string
+      required: true
+    - name: owner
+      label: 오너 이름
+      type: string
+      required: true
+    - name: owner_url
+      label: 오너 홈페이지 링크 (선택)
+      type: string
+    - name: accent
+      label: 이름과 대사의 색상
+      type: select
+      options:
+        values:
+        - name: champagne
+          label: 샴페인
+        - name: rose
+          label: 버건디 로즈
+        - name: platinum
+          label: 플래티넘
+  - name: scenes
+    label: 장면 사진 및 대사 추가 / 정렬
+    type: object
+    list: true
+    fields:
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+    - name: dialogue
+      label: 대사 순서
+      type: object
+      list: true
+      fields:
+      - name: speaker
+        label: 화자 이름
+        type: string
+        required: true
+      - name: text
+        label: 대사
         type: text
-      - name: jewels
-        label: 보석 목록
-        type: object
-        list: true
-        fields:
-          - { name: title, label: 제목 (보석 위), type: string, required: true }
-          - { name: name, label: 이름 (보석 아래), type: string, required: true }
-          - name: cut
-            label: 보석 모양
-            type: select
-            options:
-              values:
-                - { value: diamond, label: "다이아몬드컷" }
-                - { value: heart, label: "하트컷" }
-                - { value: round, label: "라운드컷" }
-                - { value: oval, label: "오벌컷" }
-                - { value: pear, label: "페어컷" }
-                - { value: emerald, label: "에메랄드컷" }
-                - { value: princess, label: "프린세스컷" }
-                - { value: marquise, label: "마퀴즈컷" }
-                - { value: cushion, label: "쿠션컷" }
-                - { value: asscher, label: "아셔컷" }
-                - { value: trillion, label: "트릴리언컷" }
-                - { value: hexagon, label: "헥사곤컷" }
-                - { value: star, label: "별컷" }
-                - { value: radiant, label: "래디언트컷" }
-                - { value: baguette, label: "바게트컷" }
-                - { value: kite, label: "카이트컷" }
-                - { value: shield, label: "쉴드컷" }
-                - { value: halfmoon, label: "반달컷" }
-                - { value: rose, label: "로즈컷" }
-                - { value: cabochon, label: "캐보션컷" }
-                - { value: briolette, label: "브리올레컷" }
-                - { value: butterfly, label: "나비컷" }
-                - { value: crescent, label: "초승달컷" }
-                - { value: flower, label: "꽃잎컷" }
-                - { value: gemflower, label: "보석꽃" }
-          - name: color
-            label: 보석 색상
-            type: select
-            options:
-              values:
-                - { value: ruby, label: "루비" }
-                - { value: garnet, label: "가넷" }
-                - { value: burgundy, label: "버건디" }
-                - { value: spinel, label: "스피넬" }
-                - { value: rosequartz, label: "로즈쿼츠" }
-                - { value: morganite, label: "모거나이트" }
-                - { value: peachsapphire, label: "피치 사파이어" }
-                - { value: padparadscha, label: "파파라차" }
-                - { value: bluesapphire, label: "블루 사파이어" }
-                - { value: aquamarine, label: "아쿠아마린" }
-                - { value: bluetopaz, label: "블루 토파즈" }
-                - { value: iolite, label: "아이올라이트" }
-                - { value: tanzanite, label: "탄자나이트" }
-                - { value: paraiba, label: "파라이바" }
-                - { value: turquoise, label: "터쿼이즈" }
-                - { value: londonblue, label: "런던 블루" }
-                - { value: emerald, label: "에메랄드" }
-                - { value: peridot, label: "페리도트" }
-                - { value: jade, label: "제이드" }
-                - { value: malachite, label: "말라카이트" }
-                - { value: greensapphire, label: "그린 사파이어" }
-                - { value: mintberyl, label: "민트 베릴" }
-                - { value: tsavorite, label: "차보라이트" }
-                - { value: olive, label: "올리브" }
-                - { value: amethyst, label: "자수정" }
-                - { value: lavender, label: "라벤더" }
-                - { value: purplesapphire, label: "퍼플 사파이어" }
-                - { value: kunzite, label: "쿤자이트" }
-                - { value: plum, label: "플럼" }
-                - { value: violet, label: "바이올렛" }
-                - { value: lilac, label: "라일락" }
-                - { value: indigo, label: "인디고" }
-                - { value: citrine, label: "시트린" }
-                - { value: champagne, label: "샴페인 골드" }
-                - { value: amber, label: "앰버" }
-                - { value: imperialtopaz, label: "임페리얼 토파즈" }
-                - { value: honey, label: "허니" }
-                - { value: smokyquartz, label: "스모키 쿼츠" }
-                - { value: cognac, label: "코냑" }
-                - { value: rosegold, label: "로즈 골드" }
-                - { value: diamond, label: "다이아몬드" }
-                - { value: platinum, label: "백금" }
-                - { value: moonstone, label: "문스톤" }
-                - { value: whitepearl, label: "화이트 펄" }
-                - { value: onyx, label: "오닉스" }
-                - { value: blackdiamond, label: "블랙 다이아몬드" }
-                - { value: grayspinel, label: "그레이 스피넬" }
-                - { value: ivory, label: "아이보리" }
-                - { value: opal, label: "오팔" }
-                - { value: aurora, label: "오로라" }
-                - { value: alexandrite, label: "알렉산드라이트" }
-                - { value: rainbow, label: "미스틱 레인보우" }
+        required: true
+- name: plots
+  label: 06 MY PLOTS · 플롯
+  type: file
+  path: data/world/plots.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: button_label
+    label: 바로가기 버튼 이름
+    type: string
+  - name: plots
+    label: 플롯 추가 / 정렬
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 플롯 제목
+      type: string
+      required: true
+    - name: description
+      label: 소개 문구
+      type: text
+    - name: url
+      label: 플롯 링크
+      type: string
+      required: true
+    - name: collection
+      label: 컬렉션명 (비워두면 일반 플롯)
+      type: string
+    - name: image
+      label: 일러스트
+      type: image
+      required: true
+    - name: alt
+      label: 이미지 설명 (접근성)
+      type: string
+- name: consideration
+  label: 07 CONSIDERATION LIST · 배려 리스트
+  type: file
+  path: data/world/consideration.json
+  format: json
+  fields:
+  - name: page_title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: page_subtitle
+    label: 한글 부제목
+    type: string
+  - name: notice
+    label: 상단 배려 안내 문구
+    type: text
+    required: true
+  - name: entries
+    label: 배려 대상 추가 / 정렬
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: 캐릭터 이름
+      type: string
+      required: true
+    - name: category
+      label: 장르 또는 제작자
+      type: string
+      required: true
+    - name: gem
+      label: 하트 보석 색상
+      type: select
+      options:
+        values:
+        - name: burgundy
+          label: 버건디
+        - name: platinum
+          label: 플래티넘
+        - name: black
+          label: 블랙
+        - name: rose
+          label: 로즈핑크
+- name: epilogue
+  label: 08 EPILOGUE · 마지막 페이지
+  type: file
+  path: data/world/epilogue.json
+  format: json
+  fields:
+  - name: page_title
+    label: 메뉴에 표시될 페이지 제목
+    type: string
+    required: true
+  - name: image
+    label: 엔딩 일러스트
+    type: image
+    required: true
+  - name: image_alt
+    label: 엔딩 사진 설명 (접근성)
+    type: string
+  - name: greeting
+    label: 마지막 인사
+    type: string
+  - name: button_label
+    label: HOME 돌아가기 버튼
+    type: string
+  - name: gem_image
+    label: 엔딩 하트 보석
+    type: image
+    required: true

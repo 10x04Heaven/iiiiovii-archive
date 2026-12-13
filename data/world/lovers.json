@@ -1,0 +1,64 @@
+{
+  "page_title": "LOVERS",
+  "page_subtitle": "나의 사랑하는 정실들",
+  "main_image": "/uploads/world-lovers-main.webp",
+  "main_alt": "신아훈, 우주원, 쿠죠 아오이의 세로 단체 일러스트",
+  "characters": [
+    {
+      "name": "신아훈",
+      "owner": "AHEE",
+      "owner_url": "",
+      "accent": "champagne"
+    },
+    {
+      "name": "우주원",
+      "owner": "KOI",
+      "owner_url": "",
+      "accent": "rose"
+    },
+    {
+      "name": "쿠죠 아오이",
+      "owner": "KKANG",
+      "owner_url": "",
+      "accent": "platinum"
+    }
+  ],
+  "scenes": [
+    {
+      "image": "/uploads/world-lovers-scene-2.webp",
+      "alt": "세 사람이 소파에서 가까이 앉아 카메라를 바라보는 모습",
+      "dialogue": [
+        {
+          "speaker": "우주원",
+          "text": "야, 사진 찍을까?"
+        },
+        {
+          "speaker": "쿠죠 아오이",
+          "text": "웃어, 신아훈."
+        },
+        {
+          "speaker": "신아훈",
+          "text": "어디? 나 잘 찍어줘!"
+        }
+      ]
+    },
+    {
+      "image": "/uploads/world-lovers-scene-3.webp",
+      "alt": "세 사람이 서로를 끌어안고 미소 짓는 모습",
+      "dialogue": [
+        {
+          "speaker": "우주원",
+          "text": "이렇게 껴안는 이유가 뭐야?"
+        },
+        {
+          "speaker": "쿠죠 아오이",
+          "text": "그야 떨어지기 싫으니까."
+        },
+        {
+          "speaker": "신아훈",
+          "text": "내가 제일 좋아하는 사람들이니까!"
+        }
+      ]
+    }
+  ]
+}

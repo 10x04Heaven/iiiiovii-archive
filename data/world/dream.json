@@ -1,0 +1,48 @@
+{
+  "page_title": "MY DREAM",
+  "page_subtitle": "나의 가장 소중한 이야기.",
+  "start_date": "2026-11-20",
+  "gem_image": "/uploads/world-gem-burgundy-full.png",
+  "portraits": [
+    {
+      "first_name": "OSCAR",
+      "last_name": "LINDELL",
+      "image": "/uploads/world-dream-oscar.webp",
+      "alt": "오스카 린델 — 흰색 제복 차림의 인물"
+    },
+    {
+      "first_name": "EDGAR",
+      "last_name": "WINSLOW",
+      "image": "/uploads/world-dream-edgar.webp",
+      "alt": "에드가 윈슬로 — 흰색 제복 차림의 인물"
+    }
+  ],
+  "feature_image": "/uploads/world-dream-couple-main.webp",
+  "feature_alt": "오스카와 에드가가 목도리를 함께 두른 모습",
+  "quote": "저는 해가 뜨는 한 당신의 발밑에 고개를 조아리겠습니다.\n밤이 되면 당신의 주인이 되어 당신을 품겠습니다.\n사랑합니다, 에드가.",
+  "love_phrase": "You son of a I love",
+  "album_title": "OUR ALBUM",
+  "singles": [
+    {
+      "name": "OSCAR",
+      "image": "/uploads/world-dream-single-1.webp",
+      "alt": "오스카가 책상에서 팔을 괴고 올려다보는 모습"
+    },
+    {
+      "name": "EDGAR",
+      "image": "/uploads/world-dream-single-2.webp",
+      "alt": "에드가가 눈밭에서 손으로 하트를 만드는 모습"
+    }
+  ],
+  "couples": [
+    {
+      "image": "/uploads/world-dream-couple-2.webp",
+      "alt": "줄무늬 잠옷을 입은 오스카와 에드가"
+    },
+    {
+      "image": "/uploads/world-dream-couple-3.webp",
+      "alt": "오스카와 에드가가 장난스럽게 포옹하는 모습"
+    }
+  ],
+  "footer": "A LOVE THAT GLOWS BEYOND THE STARS"
+}

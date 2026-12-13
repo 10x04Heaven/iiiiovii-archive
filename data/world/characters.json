@@ -1,0 +1,57 @@
+{
+  "page_title": "CHARACTERS",
+  "page_subtitle": "캐릭터를 선택하면 프롬프트가 열립니다.",
+  "prompt_button": "PROMPT",
+  "characters": [
+    {
+      "name": "우주원",
+      "role": "OWNER CHARACTER",
+      "featured": true,
+      "image": "/uploads/world-character-woojoo.webp",
+      "alt": "우주원 일러스트",
+      "appearance": "sharp facial features, detailed hair, 1 boy, platinum blond hair, human, crimson red eyes without light, elegant and sultry upward gaze, distinct facial features, bright and clear skin, long blond eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty boy, extremely beautiful boy, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead, 2::black eye patch on right eye::",
+      "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots",
+      "negative": ""
+    },
+    {
+      "name": "OSCAR LINDELL",
+      "role": "DREAM",
+      "featured": false,
+      "image": "/uploads/world-character-oscar.webp",
+      "alt": "OSCAR LINDELL 일러스트",
+      "appearance": "adult man, black half slicked back hair, forehead visible, combed back hair, half of the hair slicked back, slightly messy back-swept bangs, back of the hair that covers the nape of the neck, black color short men's hair, revealed forehead, human, black eyes without light, sleepy and slightly droopy eyes, drowsy gaze, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, broad shoulders and muscular build, natural aegyo-sal, sexy and sly handsome man, a single dot beneath the right eye, half-lidded eyes",
+      "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes",
+      "negative": ""
+    },
+    {
+      "name": "EDGAR WINSLOW",
+      "role": "DREAM",
+      "featured": false,
+      "image": "/uploads/world-character-edgar.webp",
+      "alt": "EDGAR WINSLOW 일러스트",
+      "appearance": "sharp facial features, detailed hair, pretty boy, sleek hair, pale blond hair, ash-blond color short hair, 2::full bangs that completely covers the forehead::, fine eyebrows, human, black eyes without light, elegant and sultry upward gaze, straight cut bangs, straight hair, neatly cut bangs with a naturally tousled volume, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, extremely beautiful boy, half-lidded eyes",
+      "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
+    },
+    {
+      "name": "슈 (남성 ver.)",
+      "role": "",
+      "featured": false,
+      "image": "/uploads/world-character-shu-male.webp",
+      "alt": "슈 (남성 ver.) 일러스트",
+      "appearance": "solo, 1 boy, cute pretty boy, light pink fluffy hair, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, slender fragile body, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead",
+      "clothing": "1.5::ouji fashion, sweet ouji fashion::, elaborate masculine sweet lolita outfit, strawberry shortcake themed prince outfit, strawberry and whipped cream motif, pastel strawberry pink and ivory color scheme, ivory blouse, voluminous bishop sleeves, layered ruffled jabot, delicate floral lace collar, pearl buttons, fitted strawberry pink jacquard waistcoat, embroidered strawberries, tiny white strawberry blossom embroidery, ornate golden buttons, decorative crimson ribbon lacing, oversized red satin bow tie, strawberry-shaped ruby brooch, 1.4::high-waisted puff shorts, pumpkin shorts::, knee-length shorts, voluminous shorts, layered ivory ruffles resembling whipped cream around shorts cuffs, small red satin bows on shorts cuffs, delicate scalloped lace trim, draped pearl waist chains, dangling strawberry charms, oversized satin back bow, miniature pink top hat, ivory lace hat trim, miniature strawberry ornaments, red satin hat ribbon, strawberry-shaped gemstone earrings, frilled lace wrist cuffs, delicate pearl bracelet, white knee-high socks with strawberry embroidery, lace-trimmed socks, ivory mary jane shoes, rounded toe shoes, red satin shoe bows, golden heart-shaped buckles, strawberry shortcake shaped shoulder bag, intricate embroidery, luxurious satin ribbons, delicate pearl embellishments, elegant antique doll fashion, ornate confectionery-inspired fashion, coordinated outfit",
+      "negative": "girl, female, breasts, dress, skirt, miniskirt, pleated skirt, petticoat, maid outfit, maid apron, lingerie, leotard, long trousers, jeans, skinny pants, plain shorts, modern casual wear, military uniform, armor, masculine bulky silhouette, cheap costume, plastic accessories, mismatched accessories"
+    },
+    {
+      "name": "슈 (여성 ver.)",
+      "role": "",
+      "featured": false,
+      "image": "/uploads/world-character-shu-female.webp",
+      "alt": "슈 (여성 ver.) 일러스트",
+      "appearance": "solo, 1 girl, cute pretty girl, 15 years old, youth, young girl, light pink fluffy hair, bangs covering the entire forehead, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, large breasts, curvy thighs, 1.4::drill hair, long ringlet curls::, twin drills, large spiral curls, defined corkscrew curls, neatly arranged curls, symmetrical ringlets, voluminous curls",
+      "clothing": "1.5::sweet lolita fashion::, elaborate strawberry shortcake themed lolita dress, strawberry and whipped cream motif, pastel strawberry pink and ivory color scheme, ivory blouse, peter pan collar, short puff sleeves, delicate lace sleeve cuffs, strawberry-shaped buttons, fitted dress bodice, decorative ribbon lacing, ruby strawberry brooch, embroidered strawberries, tiny white strawberry blossom embroidery, scalloped lace trim, voluminous knee-length bell-shaped skirt, layered petticoat, multiple tiers of ivory ruffles resembling whipped cream, intricate floral lace, strawberry-patterned skirt hem, large crimson satin waist bow, delicate draped pearl chains, ribbon back bow, long flowing ribbon tails, pink lolita bonnet, frilled ivory lace bonnet trim, miniature strawberry ornaments, red satin bonnet ribbons tied under chin, strawberry-shaped earrings, delicate pearl necklace, frilled lace wrist cuffs, miniature strawberry charms, white knee-high socks with strawberry embroidery, lace-trimmed socks, ivory mary jane shoes, red satin shoe bows, golden heart-shaped buckles, scalloped shoe trim, strawberry shortcake shaped handbag, intricate embroidery, luxurious satin ribbons, delicate pearl embellishments, ornate confectionery-inspired fashion, elegant antique doll fashion, coordinated outfit",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, maid outfit, maid apron, lingerie, swimsuit, leotard, revealing clothes, bare shoulders, cleavage, mini skirt, narrow skirt, flat skirt, plain dress, simple dress, cheap costume, oversized strawberry print, plastic accessories, messy ruffles, mismatched accessories"
+    }
+  ]
+}

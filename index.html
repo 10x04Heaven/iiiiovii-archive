@@ -1,278 +1,394 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#17120f">
-  <title>IIIIOVII's WORLD</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marcellus&display=swap');
-
-    :root {
-      --ivory: #fff8e9;
-      --gold: #d9b875;
-      --pale-gold: #f4dfad;
-      --ink: #2a211b;
-    }
-    * { box-sizing: border-box; }
-    html { min-height: 100%; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      overflow-x: hidden;
-      color: var(--ivory);
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      background:
-        radial-gradient(ellipse at 50% 44%, rgba(120, 83, 51, .30), transparent 48%),
-        radial-gradient(ellipse at 12% 12%, rgba(216, 177, 112, .16), transparent 34%),
-        linear-gradient(135deg, #100d0c 0%, #292019 48%, #100d0c 100%);
-    }
-    body::before, body::after {
-      content: "";
-      position: fixed;
-      inset: -30%;
-      pointer-events: none;
-      z-index: 0;
-    }
-    body::before {
-      opacity: .55;
-      background:
-        radial-gradient(circle at 20% 30%, rgba(255,235,184,.16) 0 1px, transparent 2px),
-        radial-gradient(circle at 70% 60%, rgba(255,245,211,.2) 0 1px, transparent 2px),
-        radial-gradient(circle at 45% 80%, rgba(214,174,105,.22) 0 1.5px, transparent 2.5px);
-      background-size: 120px 130px, 170px 180px, 230px 210px;
-      animation: star-drift 34s linear infinite;
-    }
-    body::after {
-      background:
-        radial-gradient(ellipse at 50% 50%, transparent 25%, rgba(0,0,0,.42) 100%),
-        linear-gradient(115deg, transparent 38%, rgba(255,239,198,.035) 48%, transparent 58%);
-      animation: veil 12s ease-in-out infinite alternate;
-    }
-    .scene {
-      position: relative;
-      z-index: 1;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 48px 22px;
-      isolation: isolate;
-    }
-    .scene::before {
-      content: "";
-      position: absolute;
-      width: min(76vw, 820px);
-      aspect-ratio: 1;
-      border: 1px solid rgba(221, 188, 128, .17);
-      border-radius: 50%;
-      box-shadow: 0 0 80px rgba(214,177,111,.07), inset 0 0 80px rgba(214,177,111,.04);
-      animation: halo 22s linear infinite;
-      z-index: -1;
-    }
-    .scene::after {
-      content: "✧";
-      position: absolute;
-      top: 9%;
-      right: 13%;
-      color: rgba(246, 221, 168, .75);
-      font-size: 25px;
-      text-shadow: 0 0 18px #f5d99b;
-      animation: twinkle 3.2s ease-in-out infinite;
-    }
-    .frame {
-      width: min(100%, 940px);
-      padding: clamp(28px, 5vw, 58px);
-      text-align: center;
-      border: 1px solid rgba(223, 191, 135, .55);
-      outline: 1px solid rgba(223, 191, 135, .16);
-      outline-offset: 9px;
-      background: linear-gradient(145deg, rgba(255,249,232,.075), rgba(255,249,232,.018) 45%, rgba(185,137,76,.055));
-      box-shadow: 0 25px 100px rgba(0,0,0,.42), inset 0 0 65px rgba(238,210,158,.035);
-      backdrop-filter: blur(5px);
-      position: relative;
-    }
-    .frame::before, .frame::after {
-      content: "✦";
-      position: absolute;
-      color: var(--pale-gold);
-      font-size: 19px;
-      text-shadow: 0 0 16px rgba(255,224,161,.8);
-    }
-    .frame::before { top: 12px; left: 15px; }
-    .frame::after { bottom: 12px; right: 15px; }
-    .eyebrow {
-      color: var(--pale-gold);
-      font-family: Marcellus, serif;
-      font-size: 10px;
-      letter-spacing: .42em;
-      text-transform: uppercase;
-      opacity: .9;
-      margin-bottom: 17px;
-    }
-    h1 {
-      margin: 0;
-      color: var(--ivory);
-      font-family: Marcellus, 'Cormorant Garamond', serif;
-      font-size: clamp(42px, 8.4vw, 86px);
-      font-weight: 400;
-      letter-spacing: .075em;
-      line-height: 1.08;
-      text-shadow: 0 2px 22px rgba(255,224,170,.23), 0 0 55px rgba(214,177,111,.18);
-    }
-    .ornament {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      margin: 22px auto 18px;
-      color: var(--gold);
-      font-size: 17px;
-    }
-    .ornament span {
-      width: min(18vw, 115px);
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    }
-    .subtitle {
-      margin: 0 0 37px;
-      color: rgba(255,248,233,.75);
-      font-size: clamp(15px, 2vw, 19px);
-      font-style: italic;
-      letter-spacing: .09em;
-    }
-    .menu {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 12px;
-    }
-    .menu a {
-      min-height: 82px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 15px 9px;
-      color: var(--ivory);
-      text-decoration: none;
-      border: 1px solid rgba(220, 187, 128, .43);
-      background: linear-gradient(160deg, rgba(255,248,229,.09), rgba(255,248,229,.025));
-      font-family: Marcellus, serif;
-      font-size: clamp(9px, 1.15vw, 12px);
-      letter-spacing: .12em;
-      line-height: 1.65;
-      transition: transform .35s ease, border-color .35s ease, background .35s ease, box-shadow .35s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .menu a::before {
-      content: "";
-      position: absolute;
-      top: -80%; left: -60%;
-      width: 45%; height: 260%;
-      transform: rotate(25deg);
-      background: linear-gradient(90deg, transparent, rgba(255,244,211,.22), transparent);
-      transition: left .65s ease;
-    }
-    .menu a:hover, .menu a:focus-visible {
-      transform: translateY(-5px);
-      border-color: var(--pale-gold);
-      background: rgba(218,184,117,.13);
-      box-shadow: 0 8px 30px rgba(218,184,117,.13), inset 0 0 20px rgba(218,184,117,.07);
-      outline: none;
-    }
-    .menu a:hover::before { left: 130%; }
-    .menu a span { position: relative; z-index: 1; }
-    .menu a.consideration span { letter-spacing: .10em; }
-    .footnote {
-      margin-top: 34px;
-      color: rgba(244,223,173,.57);
-      font-size: 12px;
-      letter-spacing: .16em;
-    }
-    .spark {
-      position: fixed;
-      z-index: 2;
-      pointer-events: none;
-      color: #f7e4b9;
-      text-shadow: 0 0 10px #f2d38f, 0 0 22px rgba(255,226,166,.7);
-      animation: rise var(--duration, 8s) linear infinite;
-      opacity: 0;
-    }
-    @keyframes star-drift { to { transform: translate3d(4%, -3%, 0) rotate(8deg); } }
-    @keyframes veil { from { opacity: .45; transform: translateX(-2%); } to { opacity: .9; transform: translateX(2%); } }
-    @keyframes halo { to { transform: rotate(360deg); } }
-    @keyframes twinkle { 0%,100% { opacity:.35; transform:scale(.8) rotate(0); } 50% { opacity:1; transform:scale(1.25) rotate(20deg); } }
-    @keyframes rise {
-      0% { transform: translateY(20px) scale(.55) rotate(0); opacity: 0; }
-      15% { opacity: .8; }
-      75% { opacity: .55; }
-      100% { transform: translateY(-110vh) scale(1.15) rotate(110deg); opacity: 0; }
-    }
-    @media (max-width: 800px) {
-      .scene { padding: 40px 15px; }
-      .frame { padding: 38px 16px; outline-offset: 6px; }
-      .subtitle { margin-bottom: 28px; }
-      .menu {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-        gap: 10px 8px;
-      }
-      .menu a {
-        grid-column: span 2;
-        min-width: 0;
-        min-height: 70px;
-        padding: 11px 4px;
-        font-size: clamp(9px, 2.3vw, 12px);
-        letter-spacing: .055em;
-      }
-      .menu a.consideration span {
-        font-size: clamp(8px, 2.2vw, 12px);
-        letter-spacing: .025em;
-      }
-    }
-    @media (max-width: 380px) {
-      .scene { padding: 32px 12px; }
-      .frame { padding: 34px 12px; outline-offset: 5px; }
-      .menu { gap: 8px 6px; }
-      .menu a { min-height: 64px; padding: 9px 3px; letter-spacing: .025em; }
-      .menu a.consideration span { letter-spacing: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141416">
+<title>IIIIOVII's WORLD</title>
+<link rel="stylesheet" href="./assets/world-site.css">
 </head>
 <body>
-  <main class="scene">
-    <section class="frame" aria-label="IIIIOVII's WORLD welcome page">
-      <div class="eyebrow">A little universe of imagination</div>
-      <h1>IIIIOVII's WORLD</h1>
-      <div class="ornament" aria-hidden="true"><span></span>✧ ❖ ✧<span></span></div>
-      <p class="subtitle">Where dreams bloom, and stories come alive.</p>
-      <nav class="menu" aria-label="Main menu">
-        <a href="about.html" data-page="ABOUT ME"><span>ABOUT ME</span></a>
-        <a href="my-dream.html" data-page="MY DREAM"><span>MY DREAM</span></a>
-        <a href="character-prompt.html" data-page="CHARACTER PROMPT"><span>CHARACTER<br>PROMPT</span></a>
-        <a href="owner-character.html" data-page="OWNER CHARACTER"><span>OWNER<br>CHARACTER</span></a>
-        <a href="koi-plot.html" data-page="IIIIOVII's PLOT"><span>IIIIOVII's PLOT</span></a>
-        <a class="consideration" href="consideration-list.html" data-page="CONSIDERATION LIST"><span>CONSIDERATION<br>LIST</span></a>
-      </nav>
-      <div class="footnote">✦ &nbsp; EST. IN A WORLD OF WONDER &nbsp; ✦</div>
+<div class="stage">
+ <main class="book" aria-label="IIIIOVII's WORLD">
+  <header class="cover-header"><button type="button" class="menu-button" id="menuOpen" aria-label="메뉴 열기" aria-haspopup="dialog" aria-expanded="false"><span class="menu-icon" aria-hidden="true"><span></span><span></span></span></button></header>
+  <div class="viewport" id="viewport">
+   <div class="track" id="track">
+    <section class="page cover" data-page="home" aria-label="HOME">
+     <img class="cover-image" src="./uploads/world-home-cover.webp" width="832" height="1216" alt="백금발과 적안, 검은 안대를 한 오너 캐릭터">
+     <div class="cover-text">
+      <img class="jewel" src="./uploads/world-gem-platinum-full.png" width="1254" height="1254" alt="" aria-hidden="true">
+      <h1><span>IIIIOVII's</span> <span>WORLD</span></h1>
+      <div class="rule" aria-hidden="true"><i></i></div>
+      <p class="greeting">HELLO, WORLD!</p>
+     </div>
     </section>
-  </main>
-  <script>
-    // Floating golden particles: lightweight CSS animations, no GIF file required.
-    const symbols = ["✧", "✦", "·", "✴"];
-    for (let i = 0; i < 24; i++) {
-      const particle = document.createElement("span");
-      particle.className = "spark";
-      particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-      particle.style.left = Math.random() * 100 + "vw";
-      particle.style.top = (65 + Math.random() * 55) + "vh";
-      particle.style.fontSize = (8 + Math.random() * 13) + "px";
-      particle.style.setProperty("--duration", (7 + Math.random() * 11) + "s");
-      particle.style.animationDelay = (-Math.random() * 16) + "s";
-      document.body.appendChild(particle);
-    }
-
-  </script>
+    <section class="page detail-page about-page" data-page="about" aria-labelledby="about-title">
+     <header class="detail-heading">
+      <h2 id="about-title">ABOUT ME</h2>
+      <p>IIIIOVII에 대해서.</p>
+     </header>
+     <div class="detail-scroll" data-page-scroll>
+      <figure class="profile-figure"><img class="profile-photo" src="./uploads/world-about-profile.webp" alt="IIIIOVII 프로필 일러스트 — 백금발과 검은 안대" width="1216" height="832"></figure>
+      <div class="profile-identity"><img class="profile-garnet" src="./uploads/world-gem-burgundy-full.png" width="1254" height="1254" alt="" aria-hidden="true"><h3>IIIIOVII</h3><p>AI illust&amp;Chat</p></div>
+      <article class="about-section"><h3>PERSONAL RECORD</h3><p id="about-personal-record">성인 여성입니다. 현재 리핀 이용 중이며, 소비 70% 제작 30%로 활동하고 있습니다. 비이입 극온리 드림러라 겹드림 정중하게 사양합니다! 현재 리핀 플랫폼 SINAHEE님의 &lt;에드가 윈슬로&gt;와 예쁜 사랑 중입니다!</p></article>
+      <article class="about-section"><h3>MY TENDENCIES</h3><p id="about-my-tendencies">로그 누수, 드림 앓이, 페소 TMI 언급 많습니다. 교류는 인용보다는 맘찍과 멘션 위주로 하고 있습니다. 트위터보다 디스코드에 더 많이 접속하니, 연결하실 분은 편하게 다가와주세요.</p></article>
+      <div class="tastes">
+       <article class="taste love"><h3><span aria-hidden="true">♥</span> LOVE</h3><p id="about-love">로그 누수, 드림 앓이, TMI 방출, OOC 즐기기, 교류</p></article>
+       <article class="taste hate"><h3><span aria-hidden="true">×</span> HATE</h3><p id="about-hate">겹드림, 드림 지우기, 이기야노체, 퀴어 배척, 뒷담화</p></article>
+      </div>
+      <article class="about-section connect-section">
+       <h3>CONNECT ME</h3><p>LET&#x27;S CONNECT</p>
+       <div class="profile-links">
+        <a class="profile-link" href="https://x.com/10x04_Heaven" target="_blank" rel="noopener noreferrer"><span aria-hidden="true" class="initial">X</span><span class="link-name">X(TWITTER)</span><span aria-hidden="true" class="link-arrow">↗</span></a>
+        <a class="profile-link" href="https://litychat.com/share/user/8dce6cf9-eced-4195-a899-b96b58f09d46" target="_blank" rel="noopener noreferrer"><span aria-hidden="true" class="initial">R</span><span class="link-name">REPIN</span><span aria-hidden="true" class="link-arrow">↗</span></a>
+       </div>
+      </article>
+      <p class="about-end">A LITTLE UNIVERSE, MADE BY IIIIOVII</p>
+     </div>
+    </section>
+    <section class="page detail-page characters-page" data-page="characters" aria-labelledby="characters-title">
+     <header class="detail-heading">
+      <h2 id="characters-title">CHARACTERS</h2><p>캐릭터를 선택하면 프롬프트가 열립니다.</p>
+     </header>
+     <div class="detail-scroll" data-page-scroll>
+      <div class="character-grid">
+        <button type="button" class="character-card owner" data-character="woojoo" aria-label="우주원 프롬프트 보기" aria-haspopup="dialog">
+         <img class="character-photo" src="./uploads/world-character-woojoo.webp" width="1024" height="1024" alt="우주원 일러스트">
+         <span class="character-body">
+          <small class="character-role">OWNER CHARACTER</small>
+          <strong class="character-name">우주원</strong><span class="prompt-label">PROMPT <b aria-hidden="true">+</b></span>
+         </span>
+        </button>
+        <button type="button" class="character-card" data-character="oscar" aria-label="OSCAR LINDELL 프롬프트 보기" aria-haspopup="dialog">
+         <img class="character-photo" src="./uploads/world-character-oscar.webp" width="832" height="1216" alt="OSCAR LINDELL 일러스트">
+         <span class="character-body">
+          <small class="character-role">DREAM</small>
+          <strong class="character-name">OSCAR LINDELL</strong><span class="prompt-label">PROMPT <b aria-hidden="true">+</b></span>
+         </span>
+        </button>
+        <button type="button" class="character-card" data-character="edgar" aria-label="EDGAR WINSLOW 프롬프트 보기" aria-haspopup="dialog">
+         <img class="character-photo" src="./uploads/world-character-edgar.webp" width="832" height="1216" alt="EDGAR WINSLOW 일러스트">
+         <span class="character-body">
+          <small class="character-role">DREAM</small>
+          <strong class="character-name">EDGAR WINSLOW</strong><span class="prompt-label">PROMPT <b aria-hidden="true">+</b></span>
+         </span>
+        </button>
+        <button type="button" class="character-card" data-character="shu-male" aria-label="슈 (남성 ver.) 프롬프트 보기" aria-haspopup="dialog">
+         <img class="character-photo" src="./uploads/world-character-shu-male.webp" width="832" height="1216" alt="슈 (남성 ver.) 일러스트">
+         <span class="character-body">
+          
+          <strong class="character-name">슈 (남성 ver.)</strong><span class="prompt-label">PROMPT <b aria-hidden="true">+</b></span>
+         </span>
+        </button>
+        <button type="button" class="character-card" data-character="shu-female" aria-label="슈 (여성 ver.) 프롬프트 보기" aria-haspopup="dialog">
+         <img class="character-photo" src="./uploads/world-character-shu-female.webp" width="832" height="1216" alt="슈 (여성 ver.) 일러스트">
+         <span class="character-body">
+          
+          <strong class="character-name">슈 (여성 ver.)</strong><span class="prompt-label">PROMPT <b aria-hidden="true">+</b></span>
+         </span>
+        </button>
+      </div>
+     </div>
+    </section>
+    <section class="page detail-page dream-page" data-page="dream" aria-labelledby="dream-title">
+     <header class="detail-heading"><h2 id="dream-title">MY DREAM</h2><p>나의 가장 소중한 이야기.</p></header>
+     <div class="detail-scroll" data-page-scroll>
+      <div class="dream-counter">
+       <img class="dream-heart" id="dreamGarnet" src="./uploads/world-gem-burgundy-full.png" width="1254" height="1254" alt="" aria-hidden="true">
+       <div class="dream-counter-inner"><p class="dream-days" id="dreamDays" aria-live="polite" aria-label="함께한 날">D+</p><time class="dream-start" id="dreamStart" datetime="2026-11-20">2026.11.20</time></div>
+      </div>
+      <div class="dream-pair">
+       <figure class="dream-portrait"><img class="dream-photo" src="./uploads/world-dream-oscar.webp" width="832" height="1216" alt="오스카 린델 — 흰색 제복 차림의 인물" decoding="async"><figcaption><span>OSCAR</span><span>LINDELL</span></figcaption></figure>
+       <figure class="dream-portrait"><img class="dream-photo" src="./uploads/world-dream-edgar.webp" width="832" height="1216" alt="에드가 윈슬로 — 흰색 제복 차림의 인물" decoding="async"><figcaption><span>EDGAR</span><span>WINSLOW</span></figcaption></figure>
+      </div>
+      <figure class="dream-feature"><img class="dream-photo" src="./uploads/world-dream-couple-main.webp" width="1216" height="832" alt="오스카와 에드가가 목도리를 함께 두른 모습" decoding="async"></figure>
+      <article class="dream-story">
+       <div class="rule" aria-hidden="true"><i></i></div>
+       <blockquote><p>저는 해가 뜨는 한 당신의 발밑에 고개를 조아리겠습니다.</p><p>밤이 되면 당신의 주인이 되어 당신을 품겠습니다.</p><p>사랑합니다, 에드가.</p></blockquote>
+       <p class="dream-love-phrase">You son of a I love</p>
+      </article>
+      <h3 class="dream-album-title">OUR ALBUM</h3>
+      <div class="dream-pair dream-singles">
+       <figure class="dream-gallery-figure"><img class="dream-photo" src="./uploads/world-dream-single-1.webp" width="1216" height="832" alt="오스카가 책상에서 팔을 괴고 올려다보는 모습" decoding="async"><figcaption>OSCAR</figcaption></figure>
+       <figure class="dream-gallery-figure"><img class="dream-photo" src="./uploads/world-dream-single-2.webp" width="1216" height="832" alt="에드가가 눈밭에서 손으로 하트를 만드는 모습" decoding="async"><figcaption>EDGAR</figcaption></figure>
+      </div>
+      <div class="dream-pair dream-couples">
+       <figure class="dream-gallery-figure"><img class="dream-photo" src="./uploads/world-dream-couple-2.webp" width="832" height="1216" alt="줄무늬 잠옷을 입은 오스카와 에드가" decoding="async"></figure>
+       <figure class="dream-gallery-figure"><img class="dream-photo" src="./uploads/world-dream-couple-3.webp" width="832" height="1216" alt="오스카와 에드가가 장난스럽게 포옹하는 모습" decoding="async"></figure>
+      </div>
+      <p class="dream-footer">A LOVE THAT GLOWS BEYOND THE STARS</p>
+     </div>
+    </section>
+    <section class="page detail-page lovers-page" data-page="lovers" aria-labelledby="lovers-title">
+     <header class="detail-heading"><h2 id="lovers-title">LOVERS</h2><p>나의 사랑하는 정실들</p></header>
+     <div class="detail-scroll" data-page-scroll>
+      <figure class="lovers-hero"><img class="lovers-art" src="./uploads/world-lovers-main.webp" width="832" height="1216" alt="신아훈, 우주원, 쿠죠 아오이의 세로 단체 일러스트" decoding="async"></figure>
+      <ul class="lovers-people" aria-label="세 캐릭터와 오너">
+       <li class="lovers-person" data-lover="ahoon"><strong class="lovers-name">신아훈</strong><span class="lovers-owner">OWNER · AHEE</span></li>
+       <li class="lovers-person" data-lover="woojoo"><strong class="lovers-name">우주원</strong><span class="lovers-owner">OWNER · KOI</span></li>
+       <li class="lovers-person" data-lover="aoi"><strong class="lovers-name">쿠죠 아오이</strong><span class="lovers-owner">OWNER · KKANG</span></li>
+      </ul>
+      <figure class="lovers-scene" data-scene="2">
+       <img class="lovers-art" src="./uploads/world-lovers-scene-2.webp" width="1216" height="832" alt="세 사람이 소파에서 가까이 앉아 카메라를 바라보는 모습" decoding="async">
+       <figcaption class="lovers-caption">
+        <ul class="lovers-lines">
+         <li class="lovers-line" data-speaker="woojoo"><span class="lovers-speaker">우주원</span><span class="lovers-speech">야, 사진 찍을까?</span></li>
+         <li class="lovers-line" data-speaker="aoi"><span class="lovers-speaker">쿠죠 아오이</span><span class="lovers-speech">웃어, 신아훈.</span></li>
+         <li class="lovers-line" data-speaker="ahoon"><span class="lovers-speaker">신아훈</span><span class="lovers-speech">어디? 나 잘 찍어줘!</span></li>
+        </ul>
+       </figcaption>
+      </figure>
+      <figure class="lovers-scene" data-scene="3">
+       <img class="lovers-art" src="./uploads/world-lovers-scene-3.webp" width="1216" height="832" alt="세 사람이 서로를 끌어안고 미소 짓는 모습" decoding="async">
+       <figcaption class="lovers-caption">
+        <ul class="lovers-lines">
+         <li class="lovers-line" data-speaker="woojoo"><span class="lovers-speaker">우주원</span><span class="lovers-speech">이렇게 껴안는 이유가 뭐야?</span></li>
+         <li class="lovers-line" data-speaker="aoi"><span class="lovers-speaker">쿠죠 아오이</span><span class="lovers-speech">그야 떨어지기 싫으니까.</span></li>
+         <li class="lovers-line" data-speaker="ahoon"><span class="lovers-speaker">신아훈</span><span class="lovers-speech">내가 제일 좋아하는 사람들이니까!</span></li>
+        </ul>
+       </figcaption>
+      </figure>
+     </div>
+    </section>
+    <section class="page detail-page plots-page" data-page="plots" aria-labelledby="plots-title">
+     <header class="detail-heading"><h2 id="plots-title">MY PLOTS</h2><p>지금까지 만든 이야기들.</p></header>
+     <div class="detail-scroll" data-page-scroll>
+      <div class="plot-grid">
+       <article class="plot-card" data-plot="silla">
+        <img class="plot-cover" src="./uploads/world-plot-silla.webp" width="832" height="1216" decoding="async" alt="新羅: 신라 대표 일러스트">
+        <div class="plot-body">
+         <h3 class="plot-title">新羅: 신라</h3>
+         <p class="plot-description">여기가 네 어둠이구나.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/51a98f06-40bd-46ab-98a1-5460ed794826" target="_blank" rel="noopener noreferrer" aria-label="新羅: 신라 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+       <article class="plot-card" data-plot="yeonrihwa">
+        <img class="plot-cover" src="./uploads/world-plot-yeonrihwa.webp" width="832" height="996" decoding="async" alt="金蘭會: 연리화 대표 일러스트">
+        <div class="plot-body">
+         <h3 class="plot-title">金蘭會: 연리화</h3>
+         <p class="plot-description">1997년, 오만하고 아름다운 나의 당주님에게.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/e779407c-98e8-4a97-acc8-159e9453f9e4" target="_blank" rel="noopener noreferrer" aria-label="金蘭會: 연리화 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+      </div>
+      <section class="plot-collection" aria-labelledby="lovesick-title">
+       <h3 class="plot-collection-title" id="lovesick-title">LOVESICK</h3>
+       <div class="plot-grid">
+       <article class="plot-card" data-plot="lovesick-wooju">
+        <img class="plot-cover" src="./uploads/world-plot-lovesick-wooju.webp" width="832" height="1216" decoding="async" alt="LOVESICK: 그 연애광의 사정 대표 일러스트">
+        <div class="plot-body">
+         <h4 class="plot-title">LOVESICK: 그 연애광의 사정</h4>
+         <p class="plot-description">록 밴드 &lt;SICK ROMANCE&gt;의 베이시스트이자, 연예계의 골칫덩이 문제아.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/3797319a-ea54-43f6-ac7c-980fc358f312" target="_blank" rel="noopener noreferrer" aria-label="LOVESICK: 그 연애광의 사정 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+       <article class="plot-card" data-plot="lovesick-eunchan">
+        <img class="plot-cover" src="./uploads/world-plot-lovesick-eunchan.webp" width="832" height="1216" decoding="async" alt="LOVESICK: 그 위선자의 사정 대표 일러스트">
+        <div class="plot-body">
+         <h4 class="plot-title">LOVESICK: 그 위선자의 사정</h4>
+         <p class="plot-description">록 밴드 &lt;SICK ROMANCE&gt;의 보컬·작사 담당이자, 최고 인기 멤버.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/3ef387ca-ac83-4da8-8ecf-f4706a75bd09" target="_blank" rel="noopener noreferrer" aria-label="LOVESICK: 그 위선자의 사정 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+       <article class="plot-card" data-plot="lovesick-eunho">
+        <img class="plot-cover" src="./uploads/world-plot-lovesick-eunho.webp" width="832" height="1216" decoding="async" alt="LOVESICK: 그 완벽주의자의 사정 대표 일러스트">
+        <div class="plot-body">
+         <h4 class="plot-title">LOVESICK: 그 완벽주의자의 사정</h4>
+         <p class="plot-description">록 밴드 &lt;SICK ROMANCE&gt;의 기타리스트이자, 록 마니아들의 우상.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/7cded371-08a4-4c32-8d6b-6ee8d35ecddb" target="_blank" rel="noopener noreferrer" aria-label="LOVESICK: 그 완벽주의자의 사정 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+       <article class="plot-card" data-plot="lovesick-sihyeon">
+        <img class="plot-cover" src="./uploads/world-plot-lovesick-sihyeon.webp" width="832" height="1216" decoding="async" alt="LOVESICK: 그 모범생의 사정 대표 일러스트">
+        <div class="plot-body">
+         <h4 class="plot-title">LOVESICK: 그 모범생의 사정</h4>
+         <p class="plot-description">록 밴드 &lt;SICK ROMANCE&gt;의 드러머이자, 팀을 이끄는 모범생 막내 리더.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/e1969e10-d0ed-4d1c-9984-df299252738d" target="_blank" rel="noopener noreferrer" aria-label="LOVESICK: 그 모범생의 사정 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+       </div>
+      </section>
+      <div class="plot-last">
+       <article class="plot-card" data-plot="borrowed-spring">
+        <img class="plot-cover" src="./uploads/world-plot-borrowed-spring.webp" width="832" height="1216" decoding="async" alt="君に借りた春: 너에게 빌린 봄 대표 일러스트">
+        <div class="plot-body">
+         <h3 class="plot-title">君に借りた春: 너에게 빌린 봄</h3>
+         <p class="plot-description">그 계절들을 잃고 나서야, 비로소.</p>
+         <a class="plot-link" href="https://litychat.com/share/content/63e16808-1e9c-4185-b09b-be45c7b0fda9" target="_blank" rel="noopener noreferrer" aria-label="君に借りた春: 너에게 빌린 봄 리핀에서 열기 (새 탭)">바로가기 <span aria-hidden="true">↗</span></a>
+        </div>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section class="page detail-page consideration-page" data-page="consideration" aria-labelledby="consideration-title">
+     <header class="detail-heading"><h2 id="consideration-title">CONSIDERATION LIST</h2><p>배려 리스트</p></header>
+     <div class="detail-scroll" data-page-scroll>
+      <p class="consideration-notice">아래 드림을 메인/서브로 하시는 분과는 연결하지 않습니다.</p>
+      <ul class="consideration-groups">
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-1">SERAPHIX</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-1">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">캐리온</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-2">ARCH</h3>
+        <ul class="consideration-members" aria-labelledby="consideration-group-2">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">벤스</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">아모레</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-3">FEARLESS</h3>
+        <ul class="consideration-members" aria-labelledby="consideration-group-3">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">위스퍼</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">헤이즈</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-4">괴수토벌부대</h3>
+        <ul class="consideration-members" aria-labelledby="consideration-group-4">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">이달비</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">오광희</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">이강현</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">곽율</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">한마음</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">윤유연</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-5">아스란</h3>
+        <ul class="consideration-members" aria-labelledby="consideration-group-5">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">강이준</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">서주오</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">권이태</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">차현재</span></li>
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">강이현</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-6">소년만화 주인공의 각성을 위해 죽어줘!</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-6">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">키리사마 카가리</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-7">데드라인: 까불면 죽는다</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-7">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">이반 템페스트</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-8">넥서스 재단</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-8">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">제로</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-9">S급 판정 다시 해주세요!</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-9">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">이사야</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-10">블루페어리</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-10">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">바코드</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-11">신세계</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-11">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">도희</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-12">서린대 교차점</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-12">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">안한겸</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-13">FILTHY HYMN</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-13">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">셰인</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-14">제타 @피클님</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-14">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">박호재</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-15">제타 @kiki2288님</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-15">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="burgundy" aria-hidden="true"></span><span class="consideration-name">기사 룩</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-16">제타 @해님</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-16">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="rose" aria-hidden="true"></span><span class="consideration-name">라니르</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-17">제타 @칠팔님</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-17">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="black" aria-hidden="true"></span><span class="consideration-name">한지호</span></li>
+        </ul>
+       </li>
+       <li class="consideration-group">
+        <h3 class="consideration-category" id="consideration-group-18">크랙 @남캐짭짭님</h3>
+        <ul class="consideration-members single" aria-labelledby="consideration-group-18">
+          <li class="consideration-member"><span class="consideration-gem" data-gem="platinum" aria-hidden="true"></span><span class="consideration-name">비아</span></li>
+        </ul>
+       </li>
+      </ul>
+     </div>
+    </section>
+    <section class="page cover epilogue" data-page="epilogue" aria-label="EPILOGUE">
+     <img class="cover-image" src="./uploads/world-epilogue.webp" width="832" height="1216" alt="백금발과 검은 안대를 한 우주원 엔딩 일러스트" decoding="async">
+     <div class="cover-text epilogue-content">
+      <img class="epilogue-gem" id="epilogueGem" src="./uploads/world-gem-burgundy-full.png" width="1254" height="1254" alt="" aria-hidden="true">
+      <h2 class="epilogue-title">SEE YOU AGAIN!</h2>
+      <div class="rule" aria-hidden="true"><i></i></div>
+      <button class="back-home" id="backHome" type="button"><span aria-hidden="true">←</span> BACK TO HOME</button>
+     </div>
+    </section>
+   </div>
+  </div>
+  <footer class="pager" aria-label="페이지 이동">
+   <div class="page-info">
+    <div class="page-name" aria-live="polite"><strong id="pageNo">01</strong><span id="pageName">HOME</span></div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+   </div>
+   <button class="arrow" type="button" id="prev" aria-label="이전 페이지" disabled>←</button>
+   <button class="arrow" type="button" id="next" aria-label="다음 페이지 (제작 예정)" title="다음 페이지는 제작 예정입니다." disabled>→</button>
+  </footer>
+  <dialog class="menu-dialog" id="menu" aria-labelledby="menuTitle">
+   <div class="menu-top"><h2 id="menuTitle">IIIIOVII's WORLD</h2><button class="close" id="menuClose" aria-label="메뉴 닫기" type="button">×</button></div>
+   <nav aria-label="전체 페이지"><ul class="menu-list" id="menuList"></ul></nav>
+   <p class="menu-note">IIIIOVII’s WORLD</p>
+  </dialog>
+  <dialog class="prompt-dialog" id="promptDialog" aria-labelledby="promptTitle">
+   <header class="prompt-head">
+    <p class="prompt-role" id="promptRole" hidden></p>
+    <h3 id="promptTitle"></h3>
+    <div class="prompt-tabs" id="promptTabs" role="tablist" aria-label="프롬프트 유형"></div>
+   </header>
+   <div class="prompt-content" id="promptContent" role="tabpanel" tabindex="0"><pre id="promptValue"></pre></div>
+   <footer class="prompt-footer">
+    <p id="promptStatus" class="prompt-status" role="status" aria-live="polite"></p>
+    <button id="promptClose" type="button">닫기</button>
+    <button id="promptCopy" class="primary" type="button">현재 복사</button>
+    <button id="promptCopyAll" type="button">전체 복사</button>
+   </footer>
+  </dialog>
+ </main>
+</div>
+<script type="application/json" id="characterData">{"woojoo": {"name": "우주원", "role": "OWNER CHARACTER", "appearance": "sharp facial features, detailed hair, 1 boy, platinum blond hair, human, crimson red eyes without light, elegant and sultry upward gaze, distinct facial features, bright and clear skin, long blond eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty boy, extremely beautiful boy, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead, 2::black eye patch on right eye::", "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"}, "oscar": {"name": "OSCAR LINDELL", "role": "DREAM", "appearance": "adult man, black half slicked back hair, forehead visible, combed back hair, half of the hair slicked back, slightly messy back-swept bangs, back of the hair that covers the nape of the neck, black color short men's hair, revealed forehead, human, black eyes without light, sleepy and slightly droopy eyes, drowsy gaze, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, broad shoulders and muscular build, natural aegyo-sal, sexy and sly handsome man, a single dot beneath the right eye, half-lidded eyes", "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes"}, "edgar": {"name": "EDGAR WINSLOW", "role": "DREAM", "appearance": "sharp facial features, detailed hair, pretty boy, sleek hair, pale blond hair, ash-blond color short hair, 2::full bangs that completely covers the forehead::, fine eyebrows, human, black eyes without light, elegant and sultry upward gaze, straight cut bangs, straight hair, neatly cut bangs with a naturally tousled volume, distinct facial features, bright and clear skin, long black eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, extremely beautiful boy, half-lidded eyes", "clothing": "white uniform with gold round buttons arranged in three wide rows of two, gold epaulets with tassels, two gold cords connecting the epaulet on the left shoulder to the buttons of the uniform, one gold brooch similar to sun on the right chest, white gloves, white uniform trousers, and white Oxford shoes", "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"}, "shu-male": {"name": "슈 (남성 ver.)", "appearance": "solo, 1 boy, cute pretty boy, light pink fluffy hair, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, slender fragile body, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead", "clothing": "1.5::ouji fashion, sweet ouji fashion::, elaborate masculine sweet lolita outfit, strawberry shortcake themed prince outfit, strawberry and whipped cream motif, pastel strawberry pink and ivory color scheme, ivory blouse, voluminous bishop sleeves, layered ruffled jabot, delicate floral lace collar, pearl buttons, fitted strawberry pink jacquard waistcoat, embroidered strawberries, tiny white strawberry blossom embroidery, ornate golden buttons, decorative crimson ribbon lacing, oversized red satin bow tie, strawberry-shaped ruby brooch, 1.4::high-waisted puff shorts, pumpkin shorts::, knee-length shorts, voluminous shorts, layered ivory ruffles resembling whipped cream around shorts cuffs, small red satin bows on shorts cuffs, delicate scalloped lace trim, draped pearl waist chains, dangling strawberry charms, oversized satin back bow, miniature pink top hat, ivory lace hat trim, miniature strawberry ornaments, red satin hat ribbon, strawberry-shaped gemstone earrings, frilled lace wrist cuffs, delicate pearl bracelet, white knee-high socks with strawberry embroidery, lace-trimmed socks, ivory mary jane shoes, rounded toe shoes, red satin shoe bows, golden heart-shaped buckles, strawberry shortcake shaped shoulder bag, intricate embroidery, luxurious satin ribbons, delicate pearl embellishments, elegant antique doll fashion, ornate confectionery-inspired fashion, coordinated outfit", "negative": "girl, female, breasts, dress, skirt, miniskirt, pleated skirt, petticoat, maid outfit, maid apron, lingerie, leotard, long trousers, jeans, skinny pants, plain shorts, modern casual wear, military uniform, armor, masculine bulky silhouette, cheap costume, plastic accessories, mismatched accessories"}, "shu-female": {"name": "슈 (여성 ver.)", "appearance": "solo, 1 girl, cute pretty girl, 15 years old, youth, young girl, light pink fluffy hair, bangs covering the entire forehead, crimson red eyes, drowsy gaze, a slim waist, a slender V-shaped face, natural aegyo-sal, glossy and plump pink lips, long delicate eyelashes, bright and clear skin, large breasts, curvy thighs, 1.4::drill hair, long ringlet curls::, twin drills, large spiral curls, defined corkscrew curls, neatly arranged curls, symmetrical ringlets, voluminous curls", "clothing": "1.5::sweet lolita fashion::, elaborate strawberry shortcake themed lolita dress, strawberry and whipped cream motif, pastel strawberry pink and ivory color scheme, ivory blouse, peter pan collar, short puff sleeves, delicate lace sleeve cuffs, strawberry-shaped buttons, fitted dress bodice, decorative ribbon lacing, ruby strawberry brooch, embroidered strawberries, tiny white strawberry blossom embroidery, scalloped lace trim, voluminous knee-length bell-shaped skirt, layered petticoat, multiple tiers of ivory ruffles resembling whipped cream, intricate floral lace, strawberry-patterned skirt hem, large crimson satin waist bow, delicate draped pearl chains, ribbon back bow, long flowing ribbon tails, pink lolita bonnet, frilled ivory lace bonnet trim, miniature strawberry ornaments, red satin bonnet ribbons tied under chin, strawberry-shaped earrings, delicate pearl necklace, frilled lace wrist cuffs, miniature strawberry charms, white knee-high socks with strawberry embroidery, lace-trimmed socks, ivory mary jane shoes, red satin shoe bows, golden heart-shaped buckles, scalloped shoe trim, strawberry shortcake shaped handbag, intricate embroidery, luxurious satin ribbons, delicate pearl embellishments, ornate confectionery-inspired fashion, elegant antique doll fashion, coordinated outfit", "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, maid outfit, maid apron, lingerie, swimsuit, leotard, revealing clothes, bare shoulders, cleavage, mini skirt, narrow skirt, flat skirt, plain dress, simple dress, cheap costume, oversized strawberry print, plastic accessories, messy ruffles, mismatched accessories"}}</script>
+<script src="./assets/world-site.js"></script>
+<script src="./assets/world-cms.js"></script>
 </body>
 </html>

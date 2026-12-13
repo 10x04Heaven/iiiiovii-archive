@@ -1,33 +1,49 @@
-IIIIOVII's WORLD — 업데이트 패키지
+IIIIOVII's WORLD — 기존 iiiiovii-archive 업데이트
+=================================================
 
-포함 파일
-- index.html : 메인 페이지. 배경의 움직이는 별가루 효과를 복구했고 ABOUT ME / MY DREAM 메뉴를 실제 페이지로 연결합니다.
-- about.html : 기존 ABOUT ME 페이지
-- my-dream.html : MY DREAM 페이지
-- data/about.json : ABOUT ME 편집 데이터
-- data/my-dream.json : MY DREAM 편집 데이터
-- .pages.yml : Pages CMS 설정 (두 페이지의 텍스트와 이미지 편집 필드 포함)
-- uploads/ : 인물 사진을 올릴 폴더
+이 패키지는 기존 GitHub Pages 저장소의 사이트를 8페이지 반응형 홈페이지로 교체합니다.
+새 저장소나 새 홈페이지 주소, DNS 설정을 만들 필요가 없습니다.
 
-GitHub 업로드
+[업데이트 전에]
+- 기존 iiiiovii-archive 저장소를 ZIP으로 다운로드해 보관하세요.
+- 현재 GitHub Pages의 배포 브랜치와 폴더(루트 또는 docs)를 그대로 사용하세요.
+- 현재 CNAME 파일이 있다면 절대 삭제하거나 변경하지 마세요.
+- 기존 파일들을 모두 삭제할 필요는 없습니다. 이름이 겹치는 파일만 덮어쓰세요.
+
+[업로드]
 1. ZIP 압축을 풉니다.
-2. 저장소의 index.html, about.html, .pages.yml을 새 파일로 교체합니다.
-3. my-dream.html을 저장소 최상위에 추가합니다.
-4. data 폴더의 about.json과 my-dream.json을 업로드합니다.
-5. uploads 폴더를 만들고 두 인물 사진을 업로드한 뒤, Pages CMS에서 각각 이미지 필드에 연결합니다.
-6. Commit changes를 누릅니다.
+2. 기존 저장소의 GitHub Pages 배포 폴더에 아래 내용을 함께 업로드합니다.
+   index.html, about.html, character-prompt.html, owner-character.html,
+   my-dream.html, lovers.html, koi-plot.html, consideration-list.html, epilogue.html
+   assets/ (2개 JS와 CSS)
+   data/world/ (8개의 JSON)
+   uploads/ (world-* 이미지)
+   .pages.yml (저장소 최상위; 파일명 맨 앞의 점 포함)
+3. 이전 주소로 접속할 때에도 해당 페이지로 이동할 수 있도록 이전 개별 HTML 파일들을
+   새 index.html의 해당 페이지로 연결해 두었습니다.
+4. Commit changes 후 GitHub의 Actions/Pages 배포가 끝나면 기존 사이트 주소로 접속합니다.
 
-사진을 넣는 방법
-- 업로드된 사진을 왼쪽 오스카 린델(oscar-lindell.webp), 오른쪽 에드가 윈슬로(edgar-winslow.webp)로 미리 배치했습니다.
-- 사진이 아직 없으면 현재의 O.L. / E.W. 임시 초상 자리표시자가 보입니다.
-- 직접 GitHub에 올리는 경우 uploads/oscar-lindell.webp, uploads/edgar-winslow.webp 같은 경로를 data/my-dream.json의 oscar_image, edgar_image 값에 입력해도 됩니다.
+[Pages CMS]
+- https://app.pagescms.org 에서 기존 iiiiovii-archive 저장소와 배포 브랜치를 선택합니다.
+- .pages.yml 덮어쓰기를 했다면 새로고침 후 01 HOME부터 08 EPILOGUE까지 표시됩니다.
+- 이미지, 프롬프트, 문구, SNS, 날짜, 장르, 보석, 작품 목록, LOVERS 대사를 편집할 수 있습니다.
+- CMS에서 저장하면 연결된 GitHub 브랜치에 콘텐츠가 반영되고, Pages 배포가 완료된 후 사이트에 표시됩니다.
+- 업로드 이미지 경로는 /uploads/... 형식으로 저장되며, 사이트의 서브경로나 커스텀 도메인에 맞춰 표시됩니다.
+- 기존 저장소에서 Pages가 docs 폴더에서 배포된다면 별도 경로 조정이 필요합니다.
+- .pages.yml이 숨겨진 파일이라 보이지 않으면 GitHub 저장소 최상위에서 Add file > Create new file
+  로 기존 설정을 갱신하거나 Pages CMS의 Configuration에서 설정 내용을 붙여 넣어 저장하세요.
+  패키지 외부에 제공되는 pages-cms-config.txt는 이 .pages.yml과 내용이 동일합니다.
 
-디데이
-- 시작일은 2026-11-20으로 설정되어 있습니다.
-- 시작일을 1일째로 포함해 오늘 날짜 기준으로 자동 계산합니다.
-- 날짜를 바꾸려면 data/my-dream.json 또는 Pages CMS의 시작 날짜 필드를 수정하세요.
+[추가 / 편집]
+- CHARACTERS: 캐릭터 목록에서 추가, 삭제, 순서 변경. 외형/의상/네거티브 복사 기능.
+- MY DREAM: 시작 날짜는 YYYY-MM-DD, 시작일은 D+1, 한국 시간 자정 기준.
+- LOVERS: 멤버, 오너 링크, 사진, 화자별 대사, 화자 색상 편집.
+  이름을 변경할 경우 해당 장면의 화자 이름도 함께 변경하세요.
+- MY PLOTS: 제목/대표 사진/소개/URL/컬렉션을 추가합니다.
+  같은 컬렉션명은 자동으로 한 컬렉션에 모이고, 일반 플롯은 PC에서 두 개씩 배치됩니다.
+- CONSIDERATION LIST: 동일한 장르·제작자 이름은 자동 그룹화되며, 보석 색상도 선택할 수 있습니다.
+- EPILOGUE: 사진과 인사, 보석, 돌아가기 버튼의 문구를 변경할 수 있습니다.
 
-참고
-- GitHub Pages는 정적 사이트입니다. 관리자 편집은 Pages CMS에서 GitHub 로그인 및 저장소 접근 권한 승인 후 사용할 수 있습니다.
-
-이번 업데이트: MY DREAM 하단 문구의 글꼴을 인물 이름과 동일한 Cormorant Garamond로 적용했습니다. 독립 미리보기 HTML에는 사진이 내장되어 있어 파일을 더블클릭해도 이미지가 표시됩니다.
+[로컬 테스트]
+index.html을 더블클릭하면 승인된 초기 콘텐츠를 볼 수 있습니다.
+CMS 수정 후 최신 JSON을 확인하려면 배포된 웹사이트 또는 로컬 HTTP 서버에서 열어야 합니다.
