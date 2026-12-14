@@ -4,20 +4,18 @@
   "button_label": "바로가기",
   "plots": [
     {
+      "title": "君に借りた春: 너에게 빌린 봄",
+      "description": "그 계절들을 잃고 나서야, 비로소.",
+      "url": "https://litychat.com/share/content/63e16808-1e9c-4185-b09b-be45c7b0fda9",
+      "image": "/uploads/world-plot-borrowed-spring.webp",
+      "alt": "君に借りた春: 너에게 빌린 봄 대표 일러스트"
+    },
+    {
       "title": "新羅: 신라",
       "description": "여기가 네 어둠이구나.",
       "url": "https://litychat.com/share/content/51a98f06-40bd-46ab-98a1-5460ed794826",
-      "collection": "",
       "image": "/uploads/world-plot-silla.webp",
       "alt": "新羅: 신라 대표 일러스트"
-    },
-    {
-      "title": "金蘭會: 연리화",
-      "description": "1997년, 오만하고 아름다운 나의 당주님에게.",
-      "url": "https://litychat.com/share/content/e779407c-98e8-4a97-acc8-159e9453f9e4",
-      "collection": "",
-      "image": "/uploads/world-plot-yeonrihwa.webp",
-      "alt": "金蘭會: 연리화 대표 일러스트"
     },
     {
       "title": "LOVESICK: 그 연애광의 사정",
@@ -52,12 +50,12 @@
       "alt": "LOVESICK: 그 모범생의 사정 대표 일러스트"
     },
     {
-      "title": "君に借りた春: 너에게 빌린 봄",
-      "description": "그 계절들을 잃고 나서야, 비로소.",
-      "url": "https://litychat.com/share/content/63e16808-1e9c-4185-b09b-be45c7b0fda9",
-      "collection": "",
-      "image": "/uploads/world-plot-borrowed-spring.webp",
-      "alt": "君に借りた春: 너에게 빌린 봄 대표 일러스트"
+      "title": "金蘭會: 연리화",
+      "description": "1997년, 오만하고 아름다운 나의 당주님에게.",
+      "url": "https://litychat.com/share/content/e779407c-98e8-4a97-acc8-159e9453f9e4",
+      "collection": "Team. DOKIDOKI",
+      "image": "/uploads/world-plot-yeonrihwa.webp",
+      "alt": "金蘭會: 연리화 대표 일러스트"
     }
   ]
 }
