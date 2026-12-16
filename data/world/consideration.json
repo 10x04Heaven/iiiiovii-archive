@@ -124,6 +124,11 @@
       "gem": "black"
     },
     {
+      "name": "5",
+      "category": "애프터메스",
+      "gem": "rose"
+    },
+    {
       "name": "박호재",
       "category": "제타 @피클님",
       "gem": "platinum"
@@ -147,11 +152,6 @@
       "name": "비아",
       "category": "크랙 @남캐짭짭님",
       "gem": "platinum"
-    },
-    {
-      "name": "5",
-      "category": "애프터메스",
-      "gem": "rose"
     }
   ]
 }
