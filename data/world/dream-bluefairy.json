@@ -1,7 +1,7 @@
 {
-  "page_title": "MY DREAM",
   "menu_title": "MY DREAM · BLUEFAIRY",
   "eyebrow": "작고 푸른 기적.",
+  "page_title": "MY DREAM",
   "page_subtitle": "BLUEFAIRY",
   "start_date": "2026-12-16",
   "gem_image": "/uploads/world-gem-platinum-full.png",
@@ -9,7 +9,7 @@
     {
       "first_name": "COSMIC",
       "last_name": "차우주",
-      "image": "/uploads/world-bluefairy-cosmic-avatar.webp",
+      "image": "/uploads/world-bluefairy-cosmic-avatar-v2.webp.webp",
       "alt": "코스믹(차우주)의 게임 캐릭터 — 은발과 홀로그램 무기"
     },
     {
@@ -22,7 +22,6 @@
   "feature_image": "/uploads/world-bluefairy-couple-game.webp",
   "feature_alt": "코스믹과 직살의 게임 캐릭터가 함께 전투하는 장면",
   "quote": "[전체] 코스믹: pvp 하실래요 직살님? 제가 이기면 같이 봄바람 축제 가는 걸로ㅎ\n[전체] 직살: 씨1발 내가 지면 그 망할 축제 가줄 테니까, 내가 이기면 넌 당장 광장 바닥에서 도게자 박아라. 들어와 개새끼야!!!",
-  "love_phrase": "",
   "album_title": "OUR ALBUM",
   "singles": [
     {
