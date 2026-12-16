@@ -1,0 +1,50 @@
+{
+  "page_title": "MY DREAM",
+  "menu_title": "MY DREAM · BLUEFAIRY",
+  "eyebrow": "작고 푸른 기적.",
+  "page_subtitle": "BLUEFAIRY",
+  "start_date": "2026-12-16",
+  "gem_image": "/uploads/world-gem-platinum-full.png",
+  "portraits": [
+    {
+      "first_name": "COSMIC",
+      "last_name": "차우주",
+      "image": "/uploads/world-bluefairy-cosmic-avatar.webp",
+      "alt": "코스믹(차우주)의 게임 캐릭터 — 은발과 홀로그램 무기"
+    },
+    {
+      "first_name": "JIKSAL",
+      "last_name": "편재현",
+      "image": "/uploads/world-bluefairy-jiksal-avatar.webp",
+      "alt": "직살(편재현)의 게임 캐릭터 — 흰 다람쥐 귀와 꼬리"
+    }
+  ],
+  "feature_image": "/uploads/world-bluefairy-couple-game.webp",
+  "feature_alt": "코스믹과 직살의 게임 캐릭터가 함께 전투하는 장면",
+  "quote": "[전체] 코스믹: pvp 하실래요 직살님? 제가 이기면 같이 봄바람 축제 가는 걸로ㅎ\n[전체] 직살: 씨1발 내가 지면 그 망할 축제 가줄 테니까, 내가 이기면 넌 당장 광장 바닥에서 도게자 박아라. 들어와 개새끼야!!!",
+  "love_phrase": "",
+  "album_title": "OUR ALBUM",
+  "singles": [
+    {
+      "name": "COSMIC · 차우주",
+      "image": "/uploads/world-bluefairy-cosmic-real.webp",
+      "alt": "차우주가 게이밍 의자에 앉아 미소 짓는 모습"
+    },
+    {
+      "name": "JIKSAL · 편재현",
+      "image": "/uploads/world-bluefairy-jiksal-real.webp",
+      "alt": "편재현이 헤드셋을 끼고 게임 방송을 하는 모습"
+    }
+  ],
+  "couples": [
+    {
+      "image": "/uploads/world-bluefairy-couple-real-1.webp",
+      "alt": "차우주가 게임 중인 편재현 옆에 기대어 선 모습"
+    },
+    {
+      "image": "/uploads/world-bluefairy-couple-real-2.webp",
+      "alt": "차우주와 편재현이 길에서 함께 걷는 모습"
+    }
+  ],
+  "footer": "직살에게 커플 신청🖤"
+}

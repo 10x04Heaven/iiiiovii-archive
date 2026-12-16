@@ -13,6 +13,44 @@
       "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
     },
     {
+      "name": "COSMIC",
+      "role": "DREAM",
+      "featured": false,
+      "appearance": "1boy, solo, adult male, handsome man, tall male, athletic build, pale lavender hair, medium-length layered hair, white streaks in hair, heterochromia, cyan eye, magenta eye, pale skin, fragmented floating halo, glitch effect around body, luminous geometric markings, sharp facial features, serene expression",
+      "clothing": "white futuristic fantasy longcoat, iridescent fabric, black asymmetrical inner shirt, silver geometric shoulder armor, holographic waist ornaments, translucent gloves, floating geometric accessories, crystal ear cuffs, white metallic frames, cyan and magenta crystal cores, floating magical fragments, digital distortion, fitted white trousers, white thigh holsters, white armored boots, iridescent dual pistols, dual wielding",
+      "alt": "코스믹의 게임 캐릭터 — 은빛 미래형 제복과 홀로그램 쌍권총",
+      "image": "/uploads/world-character-cosmic.webp"
+    },
+    {
+      "name": "JIKSAL",
+      "role": "DREAM",
+      "featured": false,
+      "appearance": "1boy, solo, adult male, man in his twenties, cute male, youthful adult, pretty boy, slender male, fair skin, {{{white hair}}}, {{fluffy hair}}, {{curly hair}}, soft curls, voluminous hair, short hair, 2::full natural bangs that completely covers the forehead::, black eyes, {{tareme}}, droopy eyes, gentle eyes, soft facial features, innocent expression, {{{white squirrel ears}}}, {{{white squirrel tail}}}, large fluffy squirrel tail",
+      "clothing": "white collared shirt, black necktie, thin white diagonal stripes on necktie, striped necktie, {{ivory knitted cardigan}}, buttoned cardigan, long sleeves, ribbed cuffs, large scythe, oversized scythe, long black shaft, curved silver blade, preppy fashion, soft knit fabric, black shorts, white knee-high socks, black leather loafers",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle",
+      "alt": "직살의 게임 캐릭터 — 하얀 다람쥐 귀와 꼬리, 아이보리 가디건",
+      "image": "/uploads/world-character-jiksal.webp"
+    },
+    {
+      "name": "차우주",
+      "role": "DREAM",
+      "featured": false,
+      "appearance": "1boy, solo, adult male, 30 years old, Korean man, handsome man, tall male, lean muscular male, broad shoulders, long legs, ash brown hair, medium-length hair, soft wavy hair, side-parted hair, curtain bangs, olive brown eyes, narrow eyes, fox-like eyes, long eyelashes, fair skin, sharp facial features, visible canine tooth, playful smile, smiling eyes, relaxed expression",
+      "clothing": "ivory knit polo shirt, open collar, gold wristwatch, thin gold necklace, subtle gold rings, luxury casual fashion, old money aesthetic, beige wide-leg tailored trousers, brown leather belt, brown suede loafers",
+      "alt": "차우주 — 밝은 갈색 머리와 아이보리 니트 차림",
+      "image": "/uploads/world-character-cha-wooju.webp"
+    },
+    {
+      "name": "편재현",
+      "role": "DREAM",
+      "featured": false,
+      "appearance": "1boy, solo, adult male, man in his twenties, handsome young man, fair skin, {{{black hair}}}, short hair, straight hair, {{long bangs}}, bangs reaching eyes, hair over forehead, {{red eyes}}, {{{tsurime}}}, upturned eyes, fox-like eyes, narrow eyes, sharp eyes, sharp facial features, {{{black snake tattoo on left side of neck}}}, neck tattoo, snake tattoo, multiple ear piercings, {{three piercings on each ear}}, silver ear piercings",
+      "clothing": "{{black hoodie}}, pullover hoodie, hood down, long sleeves, loose-fitting hoodie, front kangaroo pocket, black drawstrings, {{black sweatpants}}, black jogger pants, elastic waistband, casual streetwear, monochrome outfit, ribbed ankle cuffs, {{white sneakers}},",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle",
+      "alt": "편재현 — 검은 머리와 적안, 흑색 후드티와 뱀 문신",
+      "image": "/uploads/world-character-pyeon-jaehyeon.webp"
+    },
+    {
       "name": "OSCAR LINDELL",
       "role": "DREAM",
       "featured": false,

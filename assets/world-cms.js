@@ -38,7 +38,7 @@
  }
  function header(id,data){
   const p=page(id);text(p,'.detail-heading h2',data.page_title);
-  const heading=Q(p,'.detail-heading');const sub=Q(heading,'p');
+  const heading=Q(p,'.detail-heading');const sub=Q(heading,'.dream-subtitle')||Q(heading,'p');
   if(data.page_subtitle!=null){if(sub){sub.textContent=str(data.page_subtitle);sub.hidden=!str(data.page_subtitle).trim()}else if(str(data.page_subtitle).trim())heading.append(el('p','',data.page_subtitle))}
   menuName(id,data.page_title);
   return p;
@@ -84,15 +84,18 @@
   Q(p,'.character-grid').replaceChildren(...cards);
  }
  function validDate(value){const s=str(value);if(!/^\d{4}-\d\d-\d\d$/.test(s))return false;const date=new Date(s+'T00:00:00Z');return !isNaN(date.getTime())&&date.toISOString().slice(0,10)===s}
- function renderDream(d){
-  const p=header('dream',d);
-  setImage(byId('dreamGarnet'),d.gem_image,'');
-  if(validDate(d.start_date)){byId('dreamStart').setAttribute('datetime',d.start_date);byId('dreamStart').textContent=d.start_date.replaceAll('-','.');refreshDreamDays()}
+ function renderDream(d,id='dream'){
+  const p=header(id,d);
+  if(d.menu_title)menuName(id,d.menu_title);
+  const eyebrow=Q(p,'.dream-eyebrow');if(eyebrow){eyebrow.textContent=str(d.eyebrow);eyebrow.hidden=!str(d.eyebrow).trim()}
+  setImage(Q(p,'.dream-heart'),d.gem_image,'');
+  const start=Q(p,'.dream-start');
+  if(validDate(d.start_date)){start.setAttribute('datetime',d.start_date);start.textContent=d.start_date.replaceAll('-','.');refreshDreamDays()}
   const portraits=arr(d.portraits).map(v=>{const f=el('figure','dream-portrait'),cap=el('figcaption');cap.append(el('span','',v.first_name),el('span','',v.last_name));f.append(image('dream-photo',v),cap);return f});
   Q(p,'.dream-pair').replaceChildren(...portraits);
   setImage(Q(p,'.dream-feature img'),d.feature_image,d.feature_alt);
   Q(p,'.dream-story blockquote').replaceChildren(...str(d.quote).split(/\r?\n/).filter(l=>l.trim()).map(l=>el('p','',l)));
-  text(p,'.dream-love-phrase',d.love_phrase);text(p,'.dream-album-title',d.album_title);text(p,'.dream-footer',d.footer);
+  text(p,'.dream-love-phrase',d.love_phrase);Q(p,'.dream-love-phrase').hidden=!str(d.love_phrase).trim();text(p,'.dream-album-title',d.album_title);text(p,'.dream-footer',d.footer);
   const singles=arr(d.singles).map(v=>{const f=el('figure','dream-gallery-figure');f.append(image('dream-photo',v));if(v.name)f.append(el('figcaption','',v.name));return f});
   const couples=arr(d.couples).map(v=>{const f=el('figure','dream-gallery-figure');f.append(image('dream-photo',v));return f});
   Q(p,'.dream-singles').replaceChildren(...singles);Q(p,'.dream-couples').replaceChildren(...couples);
@@ -165,7 +168,7 @@
   text(p,'.epilogue-title',d.greeting);
   const b=byId('backHome'),arrow=el('span','','←');arrow.setAttribute('aria-hidden','true');b.replaceChildren(arrow,document.createTextNode(' '+str(d.button_label||'BACK TO HOME')));
  }
- const renderers={home:renderHome,about:renderAbout,characters:renderCharacters,dream:renderDream,lovers:renderLovers,plots:renderPlots,consideration:renderConsideration,epilogue:renderEpilogue};
+ const renderers={home:renderHome,about:renderAbout,characters:renderCharacters,dream:renderDream,'dream-bluefairy':d=>renderDream(d,'dream-bluefairy'),lovers:renderLovers,plots:renderPlots,consideration:renderConsideration,epilogue:renderEpilogue};
  async function refreshWorld(){
   const jobs=Object.entries(renderers).map(async ([name,render])=>{
    const response=await fetch('./data/world/'+name+'.json',{cache:'no-store'});

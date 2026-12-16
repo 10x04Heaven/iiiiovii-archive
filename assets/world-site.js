@@ -1,7 +1,7 @@
 /* The remaining sections can be inserted into .track in the listed order. Navigation only enables completed sections. */
 const order=[
  {id:'home',name:'HOME'},{id:'about',name:'ABOUT ME'},{id:'characters',name:'CHARACTERS'},
- {id:'dream',name:'MY DREAM'},{id:'lovers',name:'LOVERS'},{id:'plots',name:'MY PLOTS'},
+ {id:'dream',name:'MY DREAM'},{id:'dream-bluefairy',name:'MY DREAM · BLUEFAIRY'},{id:'lovers',name:'LOVERS'},{id:'plots',name:'MY PLOTS'},
  {id:'consideration',name:'CONSIDERATION LIST'},{id:'epilogue',name:'EPILOGUE'}
 ];
 const byId=id=>document.getElementById(id);
@@ -140,9 +140,13 @@ function dreamDayCount(now,start){
 }
 let dreamMidnightTimer;
 function refreshDreamDays(){
- const counter=byId('dreamDays'),start=byId('dreamStart').getAttribute('datetime');
- const value=dreamDayCount(new Date(),start);
- if(counter.textContent!==value)counter.textContent=value;
+ const now=new Date();
+ for(const page of document.querySelectorAll('.dream-page')){
+  const counter=page.querySelector('.dream-days'),start=page.querySelector('.dream-start')?.getAttribute('datetime');
+  if(!counter||!start)continue;
+  const value=dreamDayCount(now,start);
+  if(counter.textContent!==value)counter.textContent=value;
+ }
  clearTimeout(dreamMidnightTimer);
  const kstNow=Date.now()+9*3600000;
  dreamMidnightTimer=setTimeout(refreshDreamDays,dreamDayMs-(kstNow%dreamDayMs)+80);

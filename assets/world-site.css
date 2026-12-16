@@ -86,7 +86,7 @@ h1 span+span{font-size:.83em;letter-spacing:.18em;margin-top:8px;margin-left:.15
 .page-info{flex:1;min-width:0}
 .page-name{font-family:Georgia,serif;font-size:12px;letter-spacing:.17em;display:flex;gap:8px;align-items:center;margin-bottom:9px}
 .page-name strong{font-weight:400;color:#e6a2b4}
-.progress{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;height:2px}
+.progress{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;height:2px}
 .progress span{background:#59414b}
 .progress .current{background:#e4dfd8}
 .arrow{
@@ -517,3 +517,11 @@ h1 span+span{font-size:.83em;letter-spacing:.18em;margin-top:8px;margin-left:.15
 .character-card .character-photo{height:auto}
 .world-content-warning{margin:0;padding:7px 13px;background:#3a2330;color:#e4ced8;font:12px/1.5 var(--ui);text-align:center}
 .lovers-owner[href]{text-decoration:underline;text-underline-offset:3px}
+
+/* BLUEFAIRY — same dream album template, independent small heading. */
+.bluefairy-page .detail-heading .dream-eyebrow{font:11px/1.5 var(--ui);letter-spacing:.06em;color:#d8c4cf;margin:0 0 6px}
+.bluefairy-page .dream-story blockquote{text-align:left}
+.bluefairy-page .dream-footer{font-family:var(--ui);font-size:12px;letter-spacing:.03em}
+.bluefairy-page .dream-portrait figcaption span+span{font-family:var(--ui)}
+.bluefairy-page .dream-singles figcaption{font-family:var(--ui)}
+.dream-love-phrase[hidden],.dream-eyebrow[hidden]{display:none}
