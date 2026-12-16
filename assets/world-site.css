@@ -525,3 +525,305 @@ h1 span+span{font-size:.83em;letter-spacing:.18em;margin-top:8px;margin-left:.15
 .bluefairy-page .dream-portrait figcaption span+span{font-family:var(--ui)}
 .bluefairy-page .dream-singles figcaption{font-family:var(--ui)}
 .dream-love-phrase[hidden],.dream-eyebrow[hidden]{display:none}
+
+/* NIGHT JEWEL — an original burgundy phone-shaped archive. */
+:root{
+ --phone-width:550px;
+ --phone-height:min(880px,calc(100vh - 56px));
+ --phone-height:min(880px,calc(100dvh - 56px));
+ --bezel:8px;
+ --screen-top:20px;
+ --screen-bottom:12px;
+}
+html,body{background:#100d14}
+.stage{
+ padding:28px;
+ min-height:100vh;min-height:100dvh;
+ overflow:hidden;
+ background:
+   radial-gradient(ellipse at 15% 23%,#8f204863,transparent 48%),
+   radial-gradient(ellipse at 86% 71%,#70203759,transparent 51%),
+   radial-gradient(ellipse at 50% 47%,#b6738a35 0%,#4823344d 36%,transparent 70%),
+   radial-gradient(ellipse at 24% 90%,#331d4c61,transparent 46%),
+   repeating-linear-gradient(48deg,transparent 0 47px,#b88ba708 48px 49px,transparent 50px 96px),
+   repeating-linear-gradient(-48deg,transparent 0 47px,#b88ba708 48px 49px,transparent 50px 96px),
+   linear-gradient(145deg,#170c14 0%,#220c1b 48%,#11101c 100%);
+}
+.stage::before{
+ position:absolute;inset:-7%;z-index:0;pointer-events:none;content:"";
+ background-size:100% 100%;background-repeat:no-repeat;
+ background-image:radial-gradient(circle at 5.37% 62.14%,#f9d4dfb3 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 3.31% 27.28%,#f6e7efc2 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 23.22% 67.13%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 94.23% 31.65%,#f9d4dfb3 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 92.89% 38.06%,#e7a9ca8c 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 96.66% 3.12%,#e7a9ca8c 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 83.89% 68.59%,#f9d4dfb3 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 26.04% 10.48%,#f9d4dfb3 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 26.56% 72.14%,#e7a9ca8c 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 74.46% 20.34%,#f9d4dfb3 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 81.97% 25.74%,#e9dfe6b0 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 88.07% 89.15%,#e9dfe6b0 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 40.61% 81.30%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 76.96% 44.71%,#e9dfe6b0 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 10.51% 69.63%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 42.37% 43.34%,#f6e7efc2 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 97.13% 46.75%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 11.22% 42.85%,#e9dfe6b0 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 7.72% 37.81%,#e9dfe6b0 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 85.81% 78.84%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 57.67% 28.83%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 55.69% 46.04%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 50.62% 97.26%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 93.49% 16.47%,#e9dfe6b0 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 52.71% 66.59%,#e7a9ca8c 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 94.33% 69.44%,#f9d4dfb3 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 55.80% 22.04%,#f6e7efc2 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 89.79% 3.75%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 46.30% 25.60%,#f6e7efc2 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 19.08% 24.55%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 74.83% 50.63%,#e7a9ca8c 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 54.45% 27.72%,#e7a9ca8c 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 97.84% 33.45%,#e9dfe6b0 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 92.96% 43.12%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 60.47% 70.53%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 93.85% 54.02%,#f9d4dfb3 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 90.53% 81.42%,#e9dfe6b0 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 91.93% 67.95%,#e7a9ca8c 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 9.17% 62.23%,#f6e7efc2 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 86.24% 87.27%,#e7a9ca8c 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 51.02% 3.72%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 30.53% 26.82%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 97.16% 97.12%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 36.99% 14.02%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 47.75% 44.88%,#e7a9ca8c 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 17.13% 6.74%,#f9d4dfb3 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 72.54% 92.69%,#e9dfe6b0 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 70.11% 53.73%,#f6e7efc2 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 22.03% 25.90%,#f6e7efc2 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 73.67% 9.42%,#f9d4dfb3 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 39.52% 49.41%,#e7a9ca8c 0 0.60px,transparent 1.70px),
+  radial-gradient(circle at 51.23% 10.93%,#e7a9ca8c 0 1.00px,transparent 2.10px),
+  radial-gradient(circle at 32.68% 93.56%,#f6e7efc2 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 95.98% 31.05%,#e9dfe6b0 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 8.35% 61.70%,#f9d4dfb3 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 35.33% 61.72%,#f9d4dfb3 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 72.65% 98.45%,#e7a9ca8c 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 18.93% 27.21%,#f9d4dfb3 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 60.88% 74.33%,#e7a9ca8c 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 60.37% 48.22%,#e9dfe6b0 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 23.48% 8.46%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 76.11% 74.08%,#e7a9ca8c 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 49.12% 6.96%,#e7a9ca8c 0 0.85px,transparent 1.95px),
+  radial-gradient(circle at 58.04% 54.46%,#f9d4dfb3 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 14.39% 56.37%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 11.10% 74.44%,#e9dfe6b0 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 83.84% 25.93%,#f6e7efc2 0 1.50px,transparent 2.60px),
+  radial-gradient(circle at 10.49% 81.52%,#f9d4dfb3 0 1.25px,transparent 2.35px),
+  radial-gradient(circle at 32.58% 74.21%,#e9dfe6b0 0 0.45px,transparent 1.55px),
+  radial-gradient(circle at 18.33% 38.81%,#f9d4dfb3 0 1.50px,transparent 2.60px);
+ opacity:.72;animation:night-drift 26s ease-in-out infinite alternate;
+}
+.stage::after{
+ content:"";position:absolute;inset:-2%;z-index:0;pointer-events:none;
+ background-size:100% 100%;background-repeat:no-repeat;
+ background-image:radial-gradient(ellipse 1.1px 5px at 7% 13%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 7% 13%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 7% 13%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 8px at 19% 23%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 8px 1.1px at 19% 23%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 17.6px at 19% 23%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 7px at 5% 67%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 7px 1.1px at 5% 67%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 15.4px at 5% 67%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 5px at 28% 78%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 28% 78%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 28% 78%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 10px at 17% 87%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 10px 1.1px at 17% 87%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 22.0px at 17% 87%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 5px at 33% 12%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 33% 12%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 33% 12%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 6px at 74% 9%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 6px 1.1px at 74% 9%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 13.2px at 74% 9%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 9px at 81% 28%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 9px 1.1px at 81% 28%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 19.8px at 81% 28%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 5px at 96% 17%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 96% 17%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 96% 17%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 6px at 88% 57%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 6px 1.1px at 88% 57%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 13.2px at 88% 57%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 8px at 76% 79%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 8px 1.1px at 76% 79%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 17.6px at 76% 79%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 5px at 96% 87%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 96% 87%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 96% 87%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 5px at 63% 94%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 5px 1.1px at 63% 94%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 11.0px at 63% 94%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 4px at 14% 48%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 4px 1.1px at 14% 48%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 8.8px at 14% 48%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 4px at 89% 39%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 4px 1.1px at 89% 39%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 8.8px at 89% 39%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 4px at 37% 59%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 4px 1.1px at 37% 59%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 8.8px at 37% 59%,#e89ac74a,transparent 75%),
+  radial-gradient(ellipse 1.1px 4px at 65% 32%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(ellipse 4px 1.1px at 65% 32%,#fff5f4 0%,#edc3dc80 36%,transparent 100%),
+  radial-gradient(circle 8.8px at 65% 32%,#e89ac74a,transparent 75%);
+ opacity:.8;animation:night-glimmer 7.5s ease-in-out infinite alternate;
+}
+@keyframes night-drift{
+ 0%{transform:translate3d(-4px,13px,0);opacity:.53}
+ 55%{opacity:.88}
+ 100%{transform:translate3d(13px,-15px,0);opacity:.67}
+}
+@keyframes night-glimmer{
+ 0%,100%{transform:translate3d(0,2px,0);opacity:.35}
+ 45%{transform:translate3d(0,-5px,0);opacity:1}
+ 70%{opacity:.58}
+}
+/* Physical bezel, rather than a replica of anyone else's interface. */
+.book{
+ z-index:1;
+ width:min(100%,var(--phone-width));
+ height:var(--phone-height);min-height:0;
+ border:var(--bezel) solid #111014;
+ border-top-color:#1b181e;border-bottom-color:#08070a;
+ border-radius:43px;
+ padding:var(--screen-top) 0 var(--screen-bottom);
+ background:linear-gradient(130deg,#1b1920 0%,#09090d 44%,#100e14 100%);
+ outline:1px solid #c3b0beaf;
+ box-shadow:0 0 0 3px #5d475866,0 0 0 5px #241821cc,
+   0 0 0 6px #a184985e,0 32px 65px #000c,
+   0 0 80px #c2437540,0 0 155px #91335f28,inset 0 0 0 1px #27232a;
+}
+.book::before{
+ content:"";position:absolute;z-index:5;pointer-events:none;
+ left:50%;top:3px;transform:translateX(-50%);
+ height:10px;width:96px;border-radius:999px;
+ background:
+   radial-gradient(circle at 87% 50%,#5c6c87 0 1px,#1a253b 1.5px 3px,#08080b 3.5px 5px,transparent 5.5px),
+   linear-gradient(90deg,transparent 9%,#363039 9% 58%,transparent 58%) center/100% 2px no-repeat,
+   #09080c;
+ box-shadow:inset 0 0 0 1px #48404a80,0 1px 1px #6e5f6b30;
+}
+.book::after{
+ content:"";position:absolute;left:50%;bottom:3px;transform:translateX(-50%);
+ height:3px;width:78px;border-radius:999px;
+ background:linear-gradient(90deg,#716672,#d1c7d0,#716672);opacity:.82;
+ pointer-events:none;z-index:5;
+}
+.viewport{
+ border-radius:23px 23px 0 0;
+ background:#141416;
+}
+.cover-header{top:var(--screen-top);padding-top:15px;padding-right:18px}
+.menu-button{
+ border-radius:15px;
+ background:linear-gradient(155deg,#241821c9,#17141bc9);
+ border:1px solid #cdb2c59c;
+ box-shadow:0 3px 16px #0c071177,inset 0 1px 0 #ffffff20;
+}
+.menu-button:hover{background:linear-gradient(155deg,#52233c,#2b1929)}
+.cover::after{border-radius:15px 15px 0 0;inset:8px}
+.cover-text::before{
+ content:"";position:absolute;inset:-20px 9px 16px;z-index:-1;pointer-events:none;
+ background:
+   radial-gradient(ellipse 1px 7px at 18% 27%,#fff1ed,transparent),
+   radial-gradient(ellipse 7px 1px at 18% 27%,#fff1ed,transparent),
+   radial-gradient(circle 13px at 18% 27%,#e887b050,transparent),
+   radial-gradient(ellipse 1px 5px at 82% 43%,#fff4f6,transparent),
+   radial-gradient(ellipse 5px 1px at 82% 43%,#fff4f6,transparent),
+   radial-gradient(circle 9px at 82% 43%,#e887b05b,transparent),
+   radial-gradient(circle at 10% 67%,#f0d8e9 0 .8px,transparent 2px),
+   radial-gradient(circle at 90% 10%,#f0d8e9 0 1.4px,transparent 2.8px);
+ animation:screen-glimmer 5.7s ease-in-out infinite alternate;
+}
+@keyframes screen-glimmer{0%{opacity:.22;transform:translateY(5px)}60%{opacity:.82}100%{opacity:.47;transform:translateY(-4px)}}
+.detail-heading{position:relative}
+.detail-heading::after{
+ content:"";position:absolute;bottom:-1px;left:0;right:0;height:1px;
+ pointer-events:none;
+ background:linear-gradient(90deg,transparent 0%,#a5688499 31%,#ffe9f2ec 50%,#a5688499 69%,transparent 100%);
+ background-size:220% 100%;animation:header-glow 13s ease-in-out infinite alternate;
+ opacity:.5;
+}
+@keyframes header-glow{0%{background-position:0% 50%;opacity:.28}50%{opacity:.64}100%{background-position:100% 50%;opacity:.30}}
+.pager{
+ border-radius:0 0 22px 22px;
+ background:linear-gradient(150deg,#2c1e29,#18151c 65%,#211922);
+ border:1px solid #7e566b80;border-top-color:#b2879d7a;
+ box-shadow:inset 0 1px 10px #ffffff06;
+}
+.page-name span{min-width:0;overflow-wrap:anywhere;letter-spacing:.105em}
+.progress{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:3px}
+.progress span{border-radius:999px;background:#604356}
+.progress .current{
+ background:linear-gradient(90deg,#bc759b,#f3d9e9,#d6afca);
+ box-shadow:0 0 8px #ef8bc27a;
+}
+.arrow{
+ border-radius:50%;flex:0 0 46px;
+ border:1px solid #9e708b;
+ background:radial-gradient(circle at 30% 25%,#523247,#211925 71%);
+ box-shadow:0 4px 13px #12091066,inset 0 1px 2px #ffffff16;
+}
+.arrow:not(:disabled):hover{background:#6c2f4c;box-shadow:0 0 12px #dc79a85c}
+.arrow:disabled{box-shadow:none}
+.menu-dialog{
+ width:min(calc(100% - 76px),calc(var(--phone-width) - 16px));
+ height:calc(var(--phone-height) - 48px);min-height:0;
+ border-radius:26px;box-shadow:0 8px 30px #09040d9c;
+ background:linear-gradient(155deg,#201820f5,#111015fa);
+}
+.menu-top .close{border-radius:12px}
+.prompt-dialog{
+ width:min(calc(100% - 76px),calc(var(--phone-width) - 28px));
+ bottom:max(46px,calc((100dvh - var(--phone-height))/2 + 22px));
+ border-radius:24px 24px 18px 18px;
+}
+.prompt-dialog .prompt-footer button{border-radius:10px}
+@media(min-width:761px) and (max-height:740px){
+ :root{--phone-width:490px}
+}
+@media(max-width:600px){
+ :root{
+  --phone-width:100%;--bezel:3px;--screen-top:14px;--screen-bottom:9px;
+  --phone-height:calc(100vh - 12px);
+  --phone-height:calc(100dvh - max(6px,env(safe-area-inset-top)) - max(6px,env(safe-area-inset-bottom)));
+ }
+ .stage{
+  padding:max(6px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left));
+  place-items:center;min-height:100dvh;
+ }
+ .book{border-radius:28px;box-shadow:0 0 0 1px #86657880,0 12px 36px #08040a88;outline-color:#a08a9c}
+ .book::before{top:2px;width:72px;height:8px}
+ .book::after{bottom:2px;height:2px;width:65px}
+ .viewport{border-radius:17px 17px 0 0}
+ .cover::after{border-radius:13px 13px 0 0;inset:6px}
+ .cover-header{top:var(--screen-top);padding:10px 13px 0}
+ .pager{border-radius:0 0 16px 16px;padding:9px 12px;gap:8px}
+ .arrow{height:44px;width:44px;flex-basis:44px}
+ .menu-dialog{width:calc(100% - 20px);height:calc(var(--phone-height) - 30px);border-radius:19px}
+ .prompt-dialog{width:calc(100% - 26px);bottom:17px;border-radius:19px 19px 14px 14px}
+}
+@media(max-height:490px){
+ :root{--phone-height:calc(100dvh - 20px);--screen-top:16px;--screen-bottom:8px}
+ .stage{padding:10px;min-height:100dvh}
+ .book{border-radius:26px}
+ .pager{min-height:51px;padding-block:4px}
+ .cover-header{padding-top:7px}
+ .menu-dialog{height:calc(var(--phone-height) - 34px)}
+ .prompt-dialog{bottom:14px;max-height:calc(100dvh - 36px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .stage::before,.stage::after,.cover-text::before,.detail-heading::after{animation:none!important;transform:none!important}
+}
