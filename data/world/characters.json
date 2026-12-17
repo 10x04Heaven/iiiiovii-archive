@@ -13,7 +13,7 @@
       "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
     },
     {
-      "name": "COSMIC(차우주)",
+      "name": "COSMIC(편재경)",
       "role": "PERSONA",
       "featured": false,
       "image": "/uploads/world-character-cosmic-v3.webp.webp",
@@ -32,13 +32,14 @@
       "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
     },
     {
-      "name": "차우주",
+      "name": "편재경",
       "role": "PERSONA",
       "featured": false,
-      "image": "/uploads/world-character-cha-wooju.webp",
+      "image": "/uploads/world-character-cha-wooju-v2.webp",
       "alt": "차우주 — 밝은 갈색 머리와 아이보리 니트 차림",
-      "appearance": "1boy, solo, adult male, 30 years old, Korean man, handsome man, tall male, lean muscular male, broad shoulders, long legs, ash brown hair, medium-length hair, soft wavy hair, side-parted hair, curtain bangs, olive brown eyes, narrow eyes, fox-like eyes, long black eyelashes, long delicate eyelashes, natural aegyo-sal, fair skin, sharp facial features, visible canine tooth, playful smile, smiling eyes, relaxed expression",
-      "clothing": "ivory knit polo shirt, open collar, gold wristwatch, thin gold necklace, subtle gold rings, luxury casual fashion, old money aesthetic, beige wide-leg tailored trousers, brown leather belt, brown suede loafers"
+      "appearance": "1boy, solo, adult male, man in his twenties, {{{extremely beautiful boy}}}, pretty boy, androgynous beauty, tall male, 183cm tall, slender body, thin body, slim waist, long legs, long slender fingers, pale fair skin, clear skin, {{{black hair}}}, short hair, straight hair, {{long bangs}}, bangs reaching eyes, hair over forehead, {{red eyes}}, deep crimson eyes, {{{tareme}}}, downturned eyes, narrow eyes, half-lidded eyes, {{{no eye highlights}}}, dull eyes, lifeless eyes, long black eyelashes, long delicate eyelashes, natural aegyo-sal, delicate facial features, sharp facial contours, pale pink lips, expressionless, cold expression, emotionless gaze, unsettling calmness, mysterious presence",
+      "clothing": "oversized charcoal gray knitted cardigan, loose white t-shirt, black wireless headphones around neck, thin silver chain necklace, black shoulder bag, relaxed minimalist streetwear, black wide-leg trousers, black canvas sneakers",
+      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
     },
     {
       "name": "편재현",
