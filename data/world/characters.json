@@ -13,8 +13,8 @@
       "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
     },
     {
-      "name": "COSMIC",
-      "role": "DREAM",
+      "name": "COSMIC(차우주)",
+      "role": "PERSONA",
       "featured": false,
       "image": "/uploads/world-character-cosmic-v2.webp.webp",
       "alt": "코스믹의 게임 캐릭터 — 은빛 미래형 제복과 홀로그램 쌍권총",
@@ -22,7 +22,7 @@
       "clothing": "flowing black high-collar longcoat, layered black fabric, asymmetrical cloak, matte black fitted shirt, black leather trousers, black waist chains, concealed thigh holsters, black knee-high boots, black gloves, obsidian earrings, dark metallic rings, spectral dual pistols, solid black metal, white glowing runes, smoky shadow trails, floating black particles, dual wielding"
     },
     {
-      "name": "JIKSAL",
+      "name": "JIKSAL(편재현)",
       "role": "DREAM",
       "featured": false,
       "image": "/uploads/world-character-jiksal.webp",
@@ -33,7 +33,7 @@
     },
     {
       "name": "차우주",
-      "role": "DREAM",
+      "role": "PERSONA",
       "featured": false,
       "image": "/uploads/world-character-cha-wooju.webp",
       "alt": "차우주 — 밝은 갈색 머리와 아이보리 니트 차림",
@@ -52,7 +52,7 @@
     },
     {
       "name": "OSCAR LINDELL",
-      "role": "DREAM",
+      "role": "PERSONA",
       "featured": false,
       "image": "/uploads/world-character-oscar.webp",
       "alt": "OSCAR LINDELL 일러스트",
