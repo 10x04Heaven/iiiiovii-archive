@@ -13,45 +13,6 @@
       "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
     },
     {
-      "name": "COSMIC(편재경)",
-      "role": "PERSONA",
-      "featured": false,
-      "image": "/uploads/world-character-cosmic-v3.webp.webp",
-      "alt": "코스믹의 게임 캐릭터 — 검은 롱코트와 검은 쌍권총",
-      "appearance": "1boy, solo, adult male, handsome man, very tall male, lean muscular build, jet black hair, side-parted hair, curtain bangs, parted bangs, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead, very long straight hair, floating hair, pure white glowing eyes, long black eyelashes, pale gray skin, shadow-covered fingertips, black smoke emanating from body, dissolving shadow edges, expressionless, mysterious presence",
-      "clothing": "flowing black high-collar longcoat, layered black fabric, asymmetrical cloak, matte black fitted shirt, black leather trousers, black waist chains, concealed thigh holsters, black knee-high boots, black gloves, obsidian earrings, dark metallic rings, spectral dual pistols, solid black metal, white glowing runes, smoky shadow trails, floating black particles, dual wielding"
-    },
-    {
-      "name": "JIKSAL(편재현)",
-      "role": "DREAM",
-      "featured": false,
-      "image": "/uploads/world-character-jiksal-v2.webp",
-      "alt": "직살의 게임 캐릭터 — 하얀 다람쥐 귀와 꼬리, 아이보리 가디건",
-      "appearance": "1boy, solo, adult male, man in his twenties, cute male, youthful adult, pretty boy, slender male, fair skin, {{{white hair}}}, {{fluffy hair}}, {{curly hair}}, soft curls, voluminous hair, short hair, 2::full natural bangs that completely covers the forehead::, black eyes, {{tareme}}, droopy eyes, gentle eyes, long black eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, soft facial features, innocent expression, {{{white squirrel ears}}}, {{{white squirrel tail}}}, large fluffy squirrel tail",
-      "clothing": "white collared shirt, black necktie, thin white diagonal stripes on necktie, striped necktie, {{ivory knitted cardigan}}, buttoned cardigan, long sleeves, ribbed cuffs, large scythe, oversized scythe, long black shaft, curved silver blade, preppy fashion, soft knit fabric, black shorts, white knee-high socks, black leather loafers",
-      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
-    },
-    {
-      "name": "편재경",
-      "role": "PERSONA",
-      "featured": false,
-      "image": "/uploads/world-character-cha-wooju-v2.webp",
-      "alt": "차우주 — 밝은 갈색 머리와 아이보리 니트 차림",
-      "appearance": "1boy, solo, adult male, man in his twenties, {{{extremely beautiful boy}}}, pretty boy, androgynous beauty, tall male, 183cm tall, slender body, thin body, slim waist, long legs, long slender fingers, pale fair skin, clear skin, {{{black hair}}}, short hair, straight hair, {{long bangs}}, bangs reaching eyes, hair over forehead, {{red eyes}}, deep crimson eyes, {{{tareme}}}, downturned eyes, narrow eyes, half-lidded eyes, {{{no eye highlights}}}, dull eyes, lifeless eyes, long black eyelashes, long delicate eyelashes, natural aegyo-sal, delicate facial features, sharp facial contours, pale pink lips, expressionless, cold expression, emotionless gaze, unsettling calmness, mysterious presence",
-      "clothing": "oversized charcoal gray knitted cardigan, loose white t-shirt, black wireless headphones around neck, thin silver chain necklace, black shoulder bag, relaxed minimalist streetwear, black wide-leg trousers, black canvas sneakers",
-      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
-    },
-    {
-      "name": "편재현",
-      "role": "DREAM",
-      "featured": false,
-      "image": "/uploads/world-character-pyeon-jaehyeon.webp",
-      "alt": "편재현 — 검은 머리와 적안, 흑색 후드티와 뱀 문신",
-      "appearance": "1boy, solo, adult male, man in his twenties, handsome young man, fair skin, {{{black hair}}}, short hair, straight hair, {{long bangs}}, bangs reaching eyes, hair over forehead, {{red eyes}}, {{{tsurime}}}, upturned eyes, fox-like eyes, narrow eyes, sharp eyes, long black eyelashes, long delicate eyelashes, slim waist, slender body, natural aegyo-sal, sharp facial features, {{{black snake tattoo on left side of neck}}}, neck tattoo, snake tattoo, multiple ear piercings, {{three piercings on each ear}}, silver ear piercings",
-      "clothing": "dark grey hooded sweatshirt, a baggy black technical windbreaker jacket with multiple buckle straps, open jacket, {{black sweatpants}}, black jogger pants, elastic waistband, casual streetwear, monochrome outfit, ribbed ankle cuffs, {{white sneakers}}",
-      "negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle"
-    },
-    {
       "name": "오스카 린델",
       "role": "PERSONA",
       "featured": false,
