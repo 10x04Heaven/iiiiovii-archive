@@ -246,100 +246,8 @@ content:
   - name: footer
     label: 하단 문구
     type: string
-- name: dream-bluefairy
-  label: 05 MY DREAM · BLUEFAIRY
-  type: file
-  path: data/world/dream-bluefairy.json
-  format: json
-  fields:
-  - name: menu_title
-    label: 메뉴 표시 이름
-    type: string
-  - name: eyebrow
-    label: 상단 작은 문구
-    type: string
-  - name: page_title
-    label: 페이지 제목
-    type: string
-    required: true
-  - name: page_subtitle
-    label: 페이지 부제목
-    type: string
-  - name: start_date
-    label: 디데이 시작 날짜 (YYYY-MM-DD)
-    type: string
-    required: true
-  - name: gem_image
-    label: 디데이 상단 하트 보석
-    type: image
-    required: true
-  - name: portraits
-    label: 대표 캐릭터 사진
-    type: object
-    list: true
-    fields:
-    - name: first_name
-      label: 이름 첫 줄
-      type: string
-      required: true
-    - name: last_name
-      label: 이름 둘째 줄
-      type: string
-    - name: image
-      label: 일러스트
-      type: image
-      required: true
-    - name: alt
-      label: 이미지 설명 (접근성)
-      type: string
-  - name: feature_image
-    label: 메인 커플 일러스트
-    type: image
-    required: true
-  - name: feature_alt
-    label: 메인 사진 설명 (접근성)
-    type: string
-  - name: quote
-    label: 드림 소개 문구 (줄바꿈 가능)
-    type: text
-  - name: love_phrase
-    label: 사랑 문구 (선택)
-    type: string
-  - name: album_title
-    label: 앨범 제목
-    type: string
-  - name: singles
-    label: 개인 앨범 사진 추가 / 정렬
-    type: object
-    list: true
-    fields:
-    - name: name
-      label: 이름 / 캡션
-      type: string
-    - name: image
-      label: 일러스트
-      type: image
-      required: true
-    - name: alt
-      label: 이미지 설명 (접근성)
-      type: string
-  - name: couples
-    label: 커플 사진 추가 / 정렬
-    type: object
-    list: true
-    fields:
-    - name: image
-      label: 일러스트
-      type: image
-      required: true
-    - name: alt
-      label: 이미지 설명 (접근성)
-      type: string
-  - name: footer
-    label: 하단 문구
-    type: string
 - name: lovers
-  label: 06 LOVERS · 정실들
+  label: 05 LOVERS · 정실들
   type: file
   path: data/world/lovers.json
   format: json
@@ -411,7 +319,7 @@ content:
         type: text
         required: true
 - name: plots
-  label: 07 MY PLOTS · 플롯
+  label: 06 MY PLOTS · 플롯
   type: file
   path: data/world/plots.json
   format: json
@@ -453,7 +361,7 @@ content:
       label: 이미지 설명 (접근성)
       type: string
 - name: consideration
-  label: 08 CONSIDERATION LIST · 배려 리스트
+  label: 07 CONSIDERATION LIST · 배려 리스트
   type: file
   path: data/world/consideration.json
   format: json
@@ -496,7 +404,7 @@ content:
         - name: rose
           label: 로즈핑크
 - name: epilogue
-  label: 09 EPILOGUE · 마지막 페이지
+  label: 08 EPILOGUE · 마지막 페이지
   type: file
   path: data/world/epilogue.json
   format: json

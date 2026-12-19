@@ -1,7 +1,7 @@
 /* The remaining sections can be inserted into .track in the listed order. Navigation only enables completed sections. */
 const order=[
  {id:'home',name:'HOME'},{id:'about',name:'ABOUT ME'},{id:'characters',name:'CHARACTERS'},
- {id:'dream',name:'MY DREAM'},{id:'dream-bluefairy',name:'MY DREAM · BLUEFAIRY'},{id:'lovers',name:'LOVERS'},{id:'plots',name:'MY PLOTS'},
+ {id:'dream',name:'MY DREAM'},{id:'lovers',name:'LOVERS'},{id:'plots',name:'MY PLOTS'},
  {id:'consideration',name:'CONSIDERATION LIST'},{id:'epilogue',name:'EPILOGUE'}
 ];
 const byId=id=>document.getElementById(id);

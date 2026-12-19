@@ -168,7 +168,7 @@
   text(p,'.epilogue-title',d.greeting);
   const b=byId('backHome'),arrow=el('span','','←');arrow.setAttribute('aria-hidden','true');b.replaceChildren(arrow,document.createTextNode(' '+str(d.button_label||'BACK TO HOME')));
  }
- const renderers={home:renderHome,about:renderAbout,characters:renderCharacters,dream:renderDream,'dream-bluefairy':d=>renderDream(d,'dream-bluefairy'),lovers:renderLovers,plots:renderPlots,consideration:renderConsideration,epilogue:renderEpilogue};
+ const renderers={home:renderHome,about:renderAbout,characters:renderCharacters,dream:renderDream,lovers:renderLovers,plots:renderPlots,consideration:renderConsideration,epilogue:renderEpilogue};
  async function refreshWorld(){
   const jobs=Object.entries(renderers).map(async ([name,render])=>{
    const response=await fetch('./data/world/'+name+'.json',{cache:'no-store'});
