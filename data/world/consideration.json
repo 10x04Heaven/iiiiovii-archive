@@ -44,6 +44,16 @@
       "gem": "rose"
     },
     {
+      "name": "제로",
+      "category": "괴수토벌부대",
+      "gem": "platinum"
+    },
+    {
+      "name": "영일",
+      "category": "괴수토벌부대",
+      "gem": "black"
+    },
+    {
       "name": "강이준",
       "category": "아스란",
       "gem": "black"
@@ -147,6 +157,11 @@
       "name": "비아",
       "category": "크랙 @남캐짭짭님",
       "gem": "platinum"
+    },
+    {
+      "name": "지연우",
+      "category": "캔비 SINAHEE님",
+      "gem": "burgundy"
     }
   ]
 }
