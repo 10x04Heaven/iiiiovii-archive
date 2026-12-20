@@ -1,49 +1,32 @@
-IIIIOVII's WORLD — 기존 iiiiovii-archive 업데이트
+IIIIOVII's WORLD · LUMINOUS JELLYFISH
+기존 iiiiovii-archive 업데이트 전용
 =================================================
 
-이 패키지는 기존 GitHub Pages 저장소의 사이트를 8페이지 반응형 홈페이지로 교체합니다.
-새 저장소나 새 홈페이지 주소, DNS 설정을 만들 필요가 없습니다.
+[중요]
+- 새로운 저장소를 만들지 않습니다. 기존 사이트 주소와 배포 브랜치/폴더는 그대로 둡니다.
+- 먼저 현재 저장소의 ZIP 백업을 받아두세요. 이 파일은 보내주신 iiiiovii-archive-main(5).zip을 기반으로 작업했습니다. 이후 CMS에서 새로 수정했다면 그 변경사항을 확인 후 업로드하세요.
+- 압축 내부 파일만 기존 저장소 최상위(기존 배포 위치)에 덮어씁니다. 기존의 다른 파일과 이미지, CNAME은 삭제하지 마세요.
+- .pages.yml은 기존 저장소 최상위에 반드시 덮어써야 새 보석 선택지가 나타납니다.
 
-[업데이트 전에]
-- 기존 iiiiovii-archive 저장소를 ZIP으로 다운로드해 보관하세요.
-- 현재 GitHub Pages의 배포 브랜치와 폴더(루트 또는 docs)를 그대로 사용하세요.
-- 현재 CNAME 파일이 있다면 절대 삭제하거나 변경하지 마세요.
-- 기존 파일들을 모두 삭제할 필요는 없습니다. 이름이 겹치는 파일만 덮어쓰세요.
-
-[업로드]
+[GitHub 업로드 방법]
 1. ZIP 압축을 풉니다.
-2. 기존 저장소의 GitHub Pages 배포 폴더에 아래 내용을 함께 업로드합니다.
-   index.html, about.html, character-prompt.html, owner-character.html,
-   my-dream.html, lovers.html, koi-plot.html, consideration-list.html, epilogue.html
-   assets/ (2개 JS와 CSS)
-   data/world/ (8개의 JSON)
-   uploads/ (world-* 이미지)
-   .pages.yml (저장소 최상위; 파일명 맨 앞의 점 포함)
-3. 이전 주소로 접속할 때에도 해당 페이지로 이동할 수 있도록 이전 개별 HTML 파일들을
-   새 index.html의 해당 페이지로 연결해 두었습니다.
-4. Commit changes 후 GitHub의 Actions/Pages 배포가 끝나면 기존 사이트 주소로 접속합니다.
+2. 기존 저장소 https://github.com/10x04heaven/iiiiovii-archive 의 현재 사용 중인 배포 브랜치에서 Add file > Upload files를 엽니다.
+3. 풀린 폴더 자체가 아니라 그 안의 index.html, assets/, data/, uploads/, 개별 HTML, .pages.yml을 함께 드래그합니다. 기존 data 폴더와 uploads 폴더의 다른 파일을 삭제할 필요는 없습니다.
+4. Commit changes를 눌러 덮어씁니다. GitHub Pages 배포가 끝나면 기존 주소로 접속합니다.
+5. 예전 디자인이 보이면 Ctrl+F5로 새로고침하고 잠시 후 다시 확인합니다.
+   https://10x04heaven.github.io/iiiiovii-archive/
 
 [Pages CMS]
-- https://app.pagescms.org 에서 기존 iiiiovii-archive 저장소와 배포 브랜치를 선택합니다.
-- .pages.yml 덮어쓰기를 했다면 새로고침 후 01 HOME부터 08 EPILOGUE까지 표시됩니다.
-- 이미지, 프롬프트, 문구, SNS, 날짜, 장르, 보석, 작품 목록, LOVERS 대사를 편집할 수 있습니다.
-- CMS에서 저장하면 연결된 GitHub 브랜치에 콘텐츠가 반영되고, Pages 배포가 완료된 후 사이트에 표시됩니다.
-- 업로드 이미지 경로는 /uploads/... 형식으로 저장되며, 사이트의 서브경로나 커스텀 도메인에 맞춰 표시됩니다.
-- 기존 저장소에서 Pages가 docs 폴더에서 배포된다면 별도 경로 조정이 필요합니다.
-- .pages.yml이 숨겨진 파일이라 보이지 않으면 GitHub 저장소 최상위에서 Add file > Create new file
-  로 기존 설정을 갱신하거나 Pages CMS의 Configuration에서 설정 내용을 붙여 넣어 저장하세요.
-  패키지 외부에 제공되는 pages-cms-config.txt는 이 .pages.yml과 내용이 동일합니다.
+- 기존 Pages CMS (https://app.pagescms.org)에서 기존 저장소와 브랜치를 다시 열거나 새로고침합니다.
+- 8개 페이지 제목, 문구, 사진, 프롬프트, SNS, 디데이, LOVERS 대사, 작품 목록, 배려 리스트 등은 기존처럼 직접 수정할 수 있습니다.
+- 배려 리스트에는 해파리 / 진주 / 조개 / 소라 네 가지 보석 선택지가 있습니다. 선택하지 않은 새 항목은 이름과 장르를 바탕으로 자동 배치됩니다. 같은 장르는 자동 그룹화됩니다.
+- 업로드할 때 CMS 미디어에서 이미지 파일을 먼저 등록한 뒤 선택하세요. /uploads/파일명 형식으로 저장됩니다. 이미지 파일명은 영문+숫자+하이픈이 안전합니다.
+- 사진이 보이지 않으면 실제 파일이 uploads에 존재하는지, 대소문자와 확장자가 일치하는지, Pages 배포가 완료됐는지 확인하세요.
+- .pages.yml이 숨겨져 업로드되지 않으면 Pages CMS의 Configuration에서 제공된 별도 설정 TXT 내용을 붙여 넣거나 GitHub 저장소의 기존 .pages.yml을 직접 수정하세요.
+- CMS 저장 후 GitHub Pages 배포가 끝나면 홈페이지에 반영됩니다.
+- 스마트폰 프레임, 폰트, 애니메이션, 배경 등 디자인 자체의 변경은 assets/world-site.css 수정이 필요합니다.
 
-[추가 / 편집]
-- CHARACTERS: 캐릭터 목록에서 추가, 삭제, 순서 변경. 외형/의상/네거티브 복사 기능.
-- MY DREAM: 시작 날짜는 YYYY-MM-DD, 시작일은 D+1, 한국 시간 자정 기준.
-- LOVERS: 멤버, 오너 링크, 사진, 화자별 대사, 화자 색상 편집.
-  이름을 변경할 경우 해당 장면의 화자 이름도 함께 변경하세요.
-- MY PLOTS: 제목/대표 사진/소개/URL/컬렉션을 추가합니다.
-  같은 컬렉션명은 자동으로 한 컬렉션에 모이고, 일반 플롯은 PC에서 두 개씩 배치됩니다.
-- CONSIDERATION LIST: 동일한 장르·제작자 이름은 자동 그룹화되며, 보석 색상도 선택할 수 있습니다.
-- EPILOGUE: 사진과 인사, 보석, 돌아가기 버튼의 문구를 변경할 수 있습니다.
-
-[로컬 테스트]
-index.html을 더블클릭하면 승인된 초기 콘텐츠를 볼 수 있습니다.
-CMS 수정 후 최신 JSON을 확인하려면 배포된 웹사이트 또는 로컬 HTTP 서버에서 열어야 합니다.
+[로컬 확인]
+- index.html을 크롬 등에서 열면 이번 업데이트의 최신 8개 페이지를 확인할 수 있습니다.
+- 실제 배포된 사이트는 data/world/*.json을 읽어 Pages CMS의 최신 데이터를 표시합니다.
+- 예전 Bluefairy 별도 페이지는 활성화되지 않으며, 기존 URL은 MY DREAM으로 이동합니다.

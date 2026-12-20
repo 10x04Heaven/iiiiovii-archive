@@ -149,7 +149,14 @@
  }
  function renderConsideration(d){
   const p=header('consideration',d);text(p,'.consideration-notice',d.notice);
-  const groups=new Map(),allowed=new Set(['burgundy','platinum','black','rose']);
+  const groups=new Map(),gemTypes=['jellyfish','pearl','shell','conch'],allowed=new Set(gemTypes);
+  const legacy={burgundy:'shell',platinum:'pearl',black:'jellyfish',rose:'conch'};
+  function gemFor(item){
+   if(allowed.has(item.gem))return item.gem;
+   if(Object.hasOwn(legacy,str(item.gem)))return legacy[item.gem];
+   let hash=0;for(const c of str(item.name)+'|'+str(item.category))hash=(Math.imul(hash,31)+c.codePointAt(0))>>>0;
+   return gemTypes[hash%gemTypes.length];
+  }
   for(const entry of arr(d.entries)){
    const category=str(entry.category).trim()||'기타';if(!groups.has(category))groups.set(category,[]);groups.get(category).push(entry);
   }
@@ -157,7 +164,7 @@
    const group=el('li','consideration-group'),h=el('h3','consideration-category',category);h.id='consideration-group-'+(i+1);
    const memberList=el('ul','consideration-members'+(items.length===1?' single':''));memberList.setAttribute('aria-labelledby',h.id);
    for(const item of items){
-    const li=el('li','consideration-member'),gem=el('span','consideration-gem');gem.dataset.gem=allowed.has(item.gem)?item.gem:'burgundy';gem.setAttribute('aria-hidden','true');
+    const li=el('li','consideration-member'),gem=el('span','consideration-gem');gem.dataset.gem=gemFor(item);gem.setAttribute('aria-hidden','true');
     li.append(gem,el('span','consideration-name',item.name));memberList.append(li);
    }group.append(h,memberList);return group;
   });Q(p,'.consideration-groups').replaceChildren(...nodes);

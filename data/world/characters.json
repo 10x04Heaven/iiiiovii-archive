@@ -4,13 +4,14 @@
   "prompt_button": "PROMPT",
   "characters": [
     {
-      "name": "우주원",
+      "name": "코이",
       "role": "OWNER CHARACTER",
       "featured": true,
-      "image": "/uploads/world-character-woojoo.webp",
-      "alt": "우주원 일러스트",
-      "appearance": "sharp facial features, detailed hair, 1 boy, platinum blond hair, human, crimson red eyes without light, elegant and sultry upward gaze, distinct facial features, bright and clear skin, long blond eyelashes, long delicate eyelashes, slim waist, slender fragile body, natural aegyo-sal, natural plump pink glossy lips, pretty boy, extremely beautiful boy, 1.5::mid short hush cut with the back hair covering the back of the nape::, 0.5::mid long men's hair::, 5:5 part see-through bang, center-parted bangs, long wispy unkempt bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle, revealed forehead, 2::black eye patch on right eye::",
-      "clothing": "white round-neck t-shirt, black leather jacket, black choker, thin silver chain necklace, crimson red and black plaid shirt tied around waist, black trousers, black ankle lace-up boots"
+      "image": "/uploads/world-character-koi.webp",
+      "alt": "코이 — 진주빛 머리와 홀로그램 의상을 입은 해파리 모티브 오너 캐릭터",
+      "appearance": "girl, extremely beautiful girl, ethereal beauty, delicate feminine features, slender body, petite breasts, flat chest, slim waist, delicate shoulders, long slender legs, pale porcelain skin, translucent-looking skin, {{{jellyfish haircut}}}, two-tiered hair, short blunt bob, chin-length outer hair, waist-length inner hair, long thin strands of hair behind back, straight hair, silky hair, {{{choppy bangs}}}, short blunt bangs, uneven micro bangs, eyebrows visible, pearl white hair, pastel blue gradient hair, pale blue hair tips, icy blue eyes, pale blue eyes, {{{half-lidded eyes}}}, sleepy eyes, tareme, long delicate eyelashes, white eyelashes, no eye highlights, dull eyes, natural aegyo-sal, small plump lips, pouty lips, glossy pale pink lips, closed mouth, {{{expressionless}}}, emotionless gaze, doll-like face, mysterious presence",
+      "clothing": "iridescent translucent dress, holographic organza fabric, opaque pearl white bikini underneath, dome-shaped bubble skirt, layered transparent ruffles, scalloped hem, long opalescent ribbon streamers, delicate holographic silk ribbons, opal gemstone ornaments, pearl waist chains, transparent detached sleeves, barefoot, opalescent crystal anklets, iridescent calf ribbons, pastel blue white and subtle lavender color palette",
+      "negative": "long bangs, big breast, bright smile, black eyelashes, plump body, straight skirt, curvy body, shoes, tight skirt, bangs covering eyes, wide open eyes, glossy eyes, cheerful expression, side swept bangs"
     },
     {
       "name": "오스카 린델",

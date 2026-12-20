@@ -30,7 +30,7 @@ content:
     label: 표지 설명 (접근성)
     type: string
   - name: gem_image
-    label: 표지 하트 보석
+    label: 표지 보석
     type: image
     required: true
 - name: about
@@ -54,7 +54,7 @@ content:
     label: 프로필 설명 (접근성)
     type: string
   - name: gem_image
-    label: 프로필 하트 보석
+    label: 프로필 보석
     type: image
     required: true
   - name: name
@@ -178,7 +178,7 @@ content:
     type: string
     required: true
   - name: gem_image
-    label: 디데이 상단 하트 보석
+    label: 디데이 상단 보석
     type: image
     required: true
   - name: portraits
@@ -391,18 +391,18 @@ content:
       type: string
       required: true
     - name: gem
-      label: 하트 보석 색상
+      label: 바다 보석 종류
       type: select
       options:
         values:
-        - name: burgundy
-          label: 버건디
-        - name: platinum
-          label: 플래티넘
-        - name: black
-          label: 블랙
-        - name: rose
-          label: 로즈핑크
+        - name: jellyfish
+          label: 해파리
+        - name: pearl
+          label: 진주
+        - name: shell
+          label: 조개
+        - name: conch
+          label: 소라
 - name: epilogue
   label: 08 EPILOGUE · 마지막 페이지
   type: file
@@ -427,6 +427,6 @@ content:
     label: HOME 돌아가기 버튼
     type: string
   - name: gem_image
-    label: 엔딩 하트 보석
+    label: 엔딩 보석
     type: image
     required: true

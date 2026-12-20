@@ -821,3 +821,335 @@ html,body{background:#100d14}
 @media(prefers-reduced-motion:reduce){
  .stage::before,.stage::after,.cover-text::before,.detail-heading::after{animation:none!important;transform:none!important}
 }
+/* LUMINOUS JELLYFISH — pearlescent ocean theme, phase 01 HOME.
+   Content, navigation, and Pages CMS schema are independent of this skin. */
+:root{
+ color-scheme:light;
+ --black:#eff8fb;--ink:#f6fbff;--wine:#466e91;--wine-dark:#dcebf7;
+ --line:#b4cedf;--rose:#456581;--silver:#667b95;--paper:#29485e;
+ --ocean:#2b4b64;--sea-ink:#253e58;--ocean-muted:#526c85;
+ --glass:linear-gradient(138deg,#ffffffed,#e8f3fae8 65%,#e7e8f8e8);
+ --edge:#afc9df;--ice:#c5dfed;--lavender:#e1dff4;
+}
+html,body{background:#dbeaf6;color:var(--sea-ink)}
+.stage{
+ background:
+  radial-gradient(ellipse at 47% -12%,#fffffff5 0%,#f4fbff95 27%,transparent 59%),
+  radial-gradient(ellipse at 4% 34%,#c7f5f7b5,transparent 44%),
+  radial-gradient(ellipse at 98% 12%,#eee6ffb3,transparent 41%),
+  radial-gradient(ellipse at 84% 87%,#e7eaffb0,transparent 35%),
+  linear-gradient(158deg,#d6eff9 5%,#b4d0e7 49%,#8ca7c9 100%);
+}
+.stage::before{
+ inset:0;opacity:.8;animation:ocean-dust 25s ease-in-out infinite alternate;
+ background-image:
+  radial-gradient(circle at 20% 20%,#fff 0 1px,transparent 2px),
+  radial-gradient(circle at 70% 30%,#fff9 0 1px,transparent 2px),
+  radial-gradient(circle at 55% 80%,#eefaffc4 0 1px,transparent 3px);
+ background-size:119px 127px,163px 147px,201px 177px;
+ background-repeat:repeat;
+}
+.stage::after{
+ inset:-22% -34%;background-size:100% 100%;background-repeat:no-repeat;
+ background-image:conic-gradient(from 122deg at 48% 0%,transparent 0deg,#ffffff60 14deg,transparent 20deg,transparent 32deg,#ffffff5c 39deg,transparent 47deg,transparent 68deg,#eaffe85c 73deg,transparent 80deg,transparent 106deg,#fff7 113deg,transparent 124deg,transparent 360deg);
+ opacity:.62;transform:rotate(-8deg);filter:blur(9px);animation:ocean-rays 19s ease-in-out infinite alternate;
+}
+@keyframes ocean-dust{from{transform:translate(-7px,10px);opacity:.45}to{transform:translate(10px,-13px);opacity:.9}}
+@keyframes ocean-rays{from{transform:rotate(-9deg) translateX(-2%);opacity:.38}to{transform:rotate(7deg) translateX(3%);opacity:.68}}
+.ocean-decor{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.waterlight{
+ position:absolute;inset:-25% -20%;opacity:.30;transform:rotate(-14deg);
+ background:
+ repeating-radial-gradient(ellipse at 20% 4%,transparent 0 67px,#fff9 71px,transparent 75px 140px),
+ repeating-radial-gradient(ellipse at 80% 5%,transparent 0 82px,#edffffba 85px,transparent 90px 168px);
+ filter:blur(2.5px);animation:water-flow 22s ease-in-out infinite alternate;
+ mask-image:linear-gradient(#000,transparent 76%);
+}
+@keyframes water-flow{to{transform:rotate(-8deg) translate(-4%,3%)}}
+.ocean-treasure{
+ position:absolute;left:var(--x);top:var(--y);width:var(--size);aspect-ratio:1;
+ object-fit:contain;opacity:.76;filter:drop-shadow(0 12px 16px #476c9c2b) drop-shadow(0 0 16px #fff7);
+ transform:translate(-50%,-50%) rotate(var(--tilt));
+ animation:treasure-float 10s ease-in-out infinite;animation-delay:var(--delay);
+}
+.ocean-pearl{opacity:.9}
+@keyframes treasure-float{0%,100%{transform:translate(-50%,-50%) rotate(var(--tilt))}50%{transform:translate(-50%,calc(-50% - 15px)) rotate(calc(var(--tilt) + 5deg))}}
+.ocean-bubble,.ocean-star{
+ display:block;position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);
+}
+.ocean-bubble{
+ border-radius:50%;border:1px solid #f6ffffc9;
+ background:radial-gradient(circle at 29% 23%,#fff 0 9%,#eefcff55 17%,transparent 47%,#a6e4fc4d 75%,#fff9 98%);
+ box-shadow:inset -1px -1px 3px #789acc42,0 0 8px #fff5;
+ animation:bubble-rise var(--duration) linear infinite;animation-delay:var(--delay);
+}
+@keyframes bubble-rise{0%{opacity:0;transform:translate(0,65px)}18%{opacity:.8}80%{opacity:.7}100%{opacity:0;transform:translate(15px,-100px)}}
+.ocean-star{
+ background:#fff;clip-path:polygon(50% 0%,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0% 50%,42% 42%);
+ filter:drop-shadow(0 0 5px #fff);animation:glint 4.8s ease-in-out infinite;animation-delay:var(--delay)
+}
+@keyframes glint{0%,100%{opacity:.28;transform:scale(.65)}48%{opacity:1;transform:scale(1.1)}}
+.book{
+ border-color:#d6e8f2;border-top-color:#f8fdff;border-bottom-color:#a5bcd1;
+ background:linear-gradient(140deg,#f9fdff 0%,#cce1f0 31%,#fbfaff 56%,#b5c9dc 100%);
+ outline:1px solid #fcffffcb;
+ box-shadow:0 0 0 2px #93afc877,0 0 0 5px #fbfeff9c,0 30px 75px #385d8461,0 0 70px #fcffffa6,inset 0 0 0 1px #a8bdce;
+}
+.book::before{
+ background:radial-gradient(circle at 87% 50%,#afcce5 0 1px,#617f9e 1.5px 3px,#7894ac 3.5px 5px,transparent 5.5px),
+ linear-gradient(90deg,transparent 9%,#8299b0 9% 58%,transparent 58%) center/100% 2px no-repeat,#b3c7d9;
+ box-shadow:inset 0 0 0 1px #9fb5cb,0 1px 1px #fff9;
+}
+.book::after{background:linear-gradient(90deg,#86a2b9,#677f9b,#86a2b9)}
+.viewport{background:#eef8fc}
+.page,.detail-scroll,.prompt-content{scrollbar-color:#9db8cc #e8f3f9}
+.menu-button{
+ background:linear-gradient(145deg,#faffffe8,#d7e7f6cc);
+ border-color:#fff9;box-shadow:0 3px 15px #23446442,inset 0 1px 0 #fff;
+}
+.menu-icon span{height:1.5px;background:#35546e}
+.menu-button:hover{background:#fff}
+button:focus-visible,a:focus-visible{outline-color:#28658f}
+.cover[data-page="home"]{
+ background:#23415f;overflow:hidden;
+}
+.cover[data-page="home"] .cover-image{object-position:center 31%}
+.cover[data-page="home"]::before{
+ background:linear-gradient(180deg,#122f5016 0%,transparent 19%,transparent 48%,#19334d12 60%,#17304e8c 78%,#142940eb 100%);
+}
+.cover::after{
+ inset:9px;border:1px solid #effaff60;border-radius:17px 17px 2px 2px;
+ box-shadow:inset 0 0 14px #e8f6ff11;
+}
+.cover-text{padding:0 16px clamp(22px,3.8vh,36px)}
+.cover-text::before{
+ background:
+ radial-gradient(ellipse 1px 8px at 18% 32%,#fff,transparent),
+ radial-gradient(ellipse 8px 1px at 18% 32%,#fff,transparent),
+ radial-gradient(circle 15px at 18% 32%,#d6e6ff88,transparent),
+ radial-gradient(ellipse 1px 7px at 82% 29%,#fff,transparent),
+ radial-gradient(ellipse 7px 1px at 82% 29%,#fff,transparent),
+ radial-gradient(circle 13px at 82% 29%,#c8e9f77d,transparent),
+ radial-gradient(circle at 12% 67%,#e5f8ff 0 .8px,transparent 2px),
+ radial-gradient(circle at 87% 5%,#fff 0 1.3px,transparent 2.8px),
+ radial-gradient(circle at 73% 80%,#f4e5ff 0 .9px,transparent 2px);
+}
+.cover[data-page="home"] .jewel{
+ width:clamp(82px,13vh,116px);height:clamp(82px,13vh,116px);
+ margin:-8px auto -7px;
+ filter:drop-shadow(0 0 12px #c9ecff94) drop-shadow(0 3px 5px #1b325b90);
+ animation:ocean-jewel 5s ease-in-out infinite;
+}
+@keyframes ocean-jewel{0%,100%{transform:translateY(0);filter:drop-shadow(0 0 6px #ccedff80)}50%{transform:translateY(-5px);filter:drop-shadow(0 0 16px #e9f1ffcd)}}
+h1{
+ color:#f8fbff;text-shadow:0 2px 6px #172e4c90,0 0 25px #d1e9ff4d;
+ font-size:clamp(41px,7.3vw,62px);letter-spacing:.052em;
+}
+h1 span+span{color:#e6f4ff;letter-spacing:.22em;font-size:.77em;margin-top:7px}
+.greeting{color:#e9f5ff;letter-spacing:.27em;text-shadow:0 1px 5px #142b4a}
+.rule{color:#7899b6}
+.rule::before,.rule::after{background:linear-gradient(90deg,transparent,#9dbbd2,transparent)}
+.rule i{background:#a1bed3}
+.cover .rule{margin:17px auto 13px}
+.cover .rule::before,.cover .rule::after{background:linear-gradient(90deg,transparent,#f2fbffe0,transparent)}
+.cover .rule i{
+ width:5px;height:5px;border-radius:100%;transform:none;
+ background:#faffff;box-shadow:0 0 7px #e3eeff;
+}
+.pager{
+ color:#38546d;background:linear-gradient(145deg,#fafcff,#dfedf6 61%,#eceafa);
+ border-color:#b9cfe1;border-top-color:#f4fcff;box-shadow:inset 0 1px 0 #fff;
+}
+.page-name strong{color:#426f96;font-weight:600}
+.progress span{background:#c4d5e5}
+.progress .current{background:linear-gradient(90deg,#6aa7cf,#aac9ec,#9d99cc);box-shadow:0 0 6px #badcfb}
+.arrow{
+ color:#365a78;background:radial-gradient(circle at 28% 20%,#ffffff,#e0edf7 72%);
+ border-color:#9bb7cb;box-shadow:0 4px 10px #5f81a127,inset 0 1px 1px #fff;
+}
+.arrow:not(:disabled):hover{background:#cbe4fa;box-shadow:0 0 12px #fcffff}
+.arrow:disabled{border-color:#a7bdce;opacity:.45}
+.menu-dialog,.prompt-dialog{color:var(--sea-ink);background:linear-gradient(145deg,#f9fdfffa,#e7f0f9fa);border:1px solid #d4e8f5;box-shadow:0 15px 45px #32567950}
+.menu-dialog::backdrop,.prompt-dialog::backdrop{background:#29496366;backdrop-filter:blur(5px)}
+.menu-top,.menu-list li{border-color:var(--edge)}
+.menu-top .close{border-color:#acc8db;background:#f6fbff}
+.menu-link span:first-child,.menu-link[aria-current="page"] strong,.menu-link:not(:disabled):hover{color:#35698c}
+.menu-note{color:#607d95}
+/* Shared light palette on the still-unrenovated pages. Content and their own images remain unchanged. */
+.detail-page{color:var(--sea-ink);background:radial-gradient(ellipse at 12% 5%,#fff 0,transparent 43%),linear-gradient(148deg,#eff8fd,#e4edf9)}
+.detail-heading{background:linear-gradient(132deg,#fbfdff,#daeafa 72%,#e9e7f9);border-color:#c1d8e8}
+.detail-heading h2,.profile-identity h3,.character-card .character-name,.dream-days,.plot-title,.consideration-name,.lovers-name,.prompt-head h3{color:#29465f}
+.detail-heading p,.profile-identity p,.character-card .character-role,.dream-start,.dream-portrait figcaption span+span,.dream-footer,.about-end,.connect-section>p,.lovers-owner,.prompt-head .prompt-role{color:#557189}
+.detail-heading::after{background:linear-gradient(90deg,transparent,#9ab9d4,#fff,#9ab9d4,transparent)}
+.profile-figure,.character-card,.dream-portrait,.dream-gallery-figure,.dream-feature,.plot-card,.lovers-hero,.lovers-scene{border-color:var(--edge);background:#f3faff}
+.profile-identity,.character-card .character-body,.dream-portrait figcaption,.dream-singles .dream-gallery-figure figcaption,.plot-cover{border-color:var(--edge)}
+.about-section,.taste,.profile-link,.character-card,.dream-counter,.dream-story,.dream-portrait figcaption,.plot-card,.plot-collection .plot-card,.consideration-notice,.consideration-groups,.lovers-people{
+ background:var(--glass);border-color:var(--edge);box-shadow:0 4px 13px #4168890c;
+}
+.profile-photo,.character-card .character-photo,.plot-cover{background:#e2edf5}
+.about-section h3,.taste h3,.taste h3 span,.taste.hate h3,.taste.hate h3 span,.profile-link .initial,.character-card .prompt-label b,.dream-album-title,.plot-collection-title,.consideration-category{color:#456a89}
+.about-section p,.taste p,.profile-link,.character-card .prompt-label,.dream-portrait figcaption,.dream-story blockquote,.dream-story blockquote p:last-child,.dream-love-phrase,.dream-singles .dream-gallery-figure figcaption,.plot-description,.consideration-notice{color:#314e65}
+.profile-link .link-arrow{color:#5c7c97}
+.profile-link:hover,.profile-link:focus-visible,.character-card:hover,.character-card:focus-visible{border-color:#779cbb;background:#f6fcff}
+.character-card .prompt-label,.character-card.owner .character-body{border-color:#a9c6dc}
+.dream-counter{box-shadow:inset 0 0 0 4px #ffffff80}
+.dream-days{text-shadow:0 0 10px #fff}
+.dream-album-title::before,.dream-album-title::after,.plot-collection-title::before,.plot-collection-title::after{background:#b5cddd}
+.plot-link,.prompt-footer button,.prompt-tab{
+ color:#375a75;background:linear-gradient(145deg,#fbfdff,#d9e9f7);border-color:#a6bfd4;
+}
+.plot-link:hover,.plot-link:focus-visible,.prompt-tab[aria-selected=true],.prompt-footer button.primary{background:#466f91;color:white;border-color:#466f91}
+.consideration-group,.consideration-members,.lovers-person+.lovers-person{border-color:#bad0e0}
+.consideration-group:nth-child(even){background:#e1edf7}
+.consideration-gem{filter:drop-shadow(0 1px 3px #6389a833)}
+.lovers-person[data-lover="ahoon"] .lovers-name{color:#725b41}
+.lovers-person[data-lover="woojoo"] .lovers-name{color:#77678e}
+.lovers-person[data-lover="aoi"] .lovers-name{color:#3e6485}
+.lovers-caption{background:linear-gradient(180deg,transparent,#19354ed1 26%,#19324af5 67%,#19324a)}
+.lovers-line{color:#fff;text-shadow:0 1px 3px #132c41}
+.prompt-head,.prompt-footer{background:linear-gradient(135deg,#f7fbff,#dcebf8);border-color:var(--edge)}
+.prompt-content pre,.prompt-status{color:#29465f}
+.prompt-footer button:hover{border-color:#5d83a8}
+.world-content-warning{color:#4d5d81;background:#e3e5f5}
+.epilogue.cover{background:#243f60}
+.epilogue.cover::before{background:linear-gradient(180deg,#122f5010,transparent 16%,transparent 39%,#19334d30 55%,#17304eae 75%,#142940eb 100%)}
+.epilogue-title{color:#f4fbff;text-shadow:0 2px 15px #132c41ad}
+.back-home{color:#f0f7ff;background:#27445dd0;border-color:#c8dfed}
+.back-home:hover,.back-home:focus-visible{background:#466f91;border-color:#fff}
+@media(max-width:480px){
+ .lovers-caption{background:#e6f0f9;border-color:#b4cddd}
+ .lovers-line{color:#29465f;text-shadow:none}
+ .lovers-line[data-speaker="ahoon"] .lovers-speaker{color:#725b41}
+ .lovers-line[data-speaker="woojoo"] .lovers-speaker{color:#77678e}
+ .lovers-line[data-speaker="aoi"] .lovers-speaker{color:#3e6485}
+}
+@media(max-width:760px){
+ .ocean-treasure{opacity:.38;width:calc(var(--size)*.72)}
+}
+@media(max-width:600px){
+ .book{box-shadow:0 0 0 1px #b4c9dd,0 9px 30px #355a805c;outline-color:#f9fdff}
+ .ocean-decor{display:none}
+ .cover::after{inset:6px}
+ .cover[data-page="home"] .jewel{width:91px;height:91px}
+ h1{font-size:clamp(38px,10.6vw,58px)}
+ .cover-text{padding-bottom:clamp(22px,3.4vh,34px)}
+}
+@media(max-height:590px){
+ .cover[data-page="home"] .jewel{width:68px;height:68px;margin-bottom:-5px}
+ h1{font-size:37px}
+ .cover-text{padding-bottom:14px}
+ .cover .rule{margin:10px auto 8px}
+}
+@media(prefers-reduced-motion:reduce){
+ .ocean-treasure,.ocean-bubble,.ocean-star,.waterlight{animation:none!important}
+ .ocean-bubble,.ocean-star{opacity:.7}
+}
+
+/* LUMINOUS JELLYFISH — phase 02 ABOUT ME, pearl identity. */
+.about-page .profile-figure{
+ border-radius:12px 12px 5px 5px;
+ border-color:#b1cce0;
+ box-shadow:0 4px 14px #52789c1c;
+}
+.about-page .profile-photo{
+ aspect-ratio:auto;
+ height:auto;
+ object-fit:contain;
+}
+.about-page .profile-identity{
+ margin-top:0;
+ padding:1px 14px 19px;
+ border-bottom:1px solid #b6d2e5;
+ background:radial-gradient(ellipse at 50% 15%,#ffffffb0,transparent 72%);
+}
+.about-page .profile-garnet{
+ width:84px;height:84px;
+ margin:0 auto -5px;
+ filter:drop-shadow(0 4px 8px #9dbbd18c) drop-shadow(0 0 11px #ffffffb0);
+ animation:pearl-float 6s ease-in-out infinite;
+}
+@keyframes pearl-float{
+ 0%,100%{transform:translateY(0);filter:drop-shadow(0 3px 6px #8faec86e) drop-shadow(0 0 7px #fff8)}
+ 50%{transform:translateY(-3px);filter:drop-shadow(0 3px 8px #8faec87d) drop-shadow(0 0 13px #fff)}
+}
+.about-page .about-section,.about-page .taste{border-radius:8px}
+.about-page .profile-link{border-radius:7px}
+@media(max-width:600px){.about-page .profile-garnet{width:76px;height:76px}}
+@media(prefers-reduced-motion:reduce){.about-page .profile-garnet{animation:none!important}}
+
+/* LUMINOUS JELLYFISH — phase 03 CHARACTERS. */
+.characters-page .character-card{border-radius:10px}
+.characters-page .character-card.owner{
+ border-color:#9fbed9;
+ background:radial-gradient(ellipse at 90% 0%,#f9f7ff,transparent 76%),linear-gradient(135deg,#faffff,#dceaf8);
+ box-shadow:0 4px 18px #658cac19,inset 0 0 0 1px #fff9;
+}
+.characters-page .character-card.owner:hover,.characters-page .character-card.owner:focus-visible{
+ border-color:#719dbf;box-shadow:0 4px 18px #658cac35;
+}
+.characters-page .character-card.owner .character-photo{aspect-ratio:1;object-fit:contain}
+.characters-page .character-card .prompt-label{border-radius:7px;background:#f9fdffd9}
+.characters-page .character-card.owner .character-role{letter-spacing:.12em}
+.prompt-tab{border-radius:7px}
+
+/* LUMINOUS JELLYFISH — phase 04 MY DREAM, scallop crystal. */
+.dream-page .dream-counter{
+ border-radius:10px;
+ background:radial-gradient(ellipse at 50% 15%,#ffffffeb,transparent 65%),linear-gradient(145deg,#f9fdff,#e1eaf9);
+ border-color:#b5ccdf;
+}
+.dream-page .dream-heart{
+ width:65px;height:auto;aspect-ratio:1;
+ margin:-4px 0 -7px;
+ filter:drop-shadow(0 3px 5px #8aadd084);
+ animation:ocean-jewel 6s ease-in-out infinite;
+}
+@media(max-width:600px){.dream-page .dream-heart{width:58px}}
+@media(prefers-reduced-motion:reduce){.dream-page .dream-heart{animation:none!important}}
+
+/* LUMINOUS JELLYFISH — phases 06 MY PLOTS and 07 CONSIDERATION. */
+.plots-page .plot-card{
+ border-radius:10px;
+ border-color:#b1cbe0;
+ box-shadow:0 4px 15px #6082a015;
+}
+.plots-page .plot-cover{width:100%;height:auto;object-fit:contain}
+.plots-page .plot-link{border-radius:7px}
+.plots-page .plot-collection-title{
+ letter-spacing:.13em;
+ color:#456985;
+}
+.consideration-page .consideration-notice{border-radius:9px}
+.consideration-page .consideration-groups{
+ border-radius:10px;
+ overflow:hidden;
+ background:#f3faff;
+}
+.consideration-page .consideration-group:nth-child(even){background:#e8f2fa}
+.consideration-page .consideration-category{font-weight:600}
+.consideration-gem[data-gem="jellyfish"]{background-image:url("../uploads/world-ocean-jellyfish-icon.webp");background-size:120%}
+.consideration-gem[data-gem="pearl"]{background-image:url("../uploads/world-ocean-pearl-icon.webp");background-size:140%}
+.consideration-gem[data-gem="shell"]{background-image:url("../uploads/world-ocean-shell-icon.webp");background-size:113%}
+.consideration-gem[data-gem="conch"]{background-image:url("../uploads/world-ocean-conch-icon.webp");background-size:113%}
+
+/* LUMINOUS JELLYFISH — phase 08 EPILOGUE, pearl farewell. */
+.epilogue .cover-image{object-position:center 25%}
+.epilogue.cover::before{
+ background:linear-gradient(180deg,#122f500e 0%,transparent 23%,transparent 51%,#1b3a5527 61%,#17304e8c 77%,#142940ed 100%);
+}
+.epilogue .epilogue-gem{
+ width:86px;height:86px;margin:-6px auto -3px;
+ animation:ocean-jewel 6s ease-in-out infinite;
+ filter:drop-shadow(0 0 12px #dcf4ffb0);
+}
+.epilogue .back-home{
+ border-radius:22px;
+ box-shadow:inset 0 1px 0 #e4f5ff35,0 4px 14px #14294050;
+}
+@media(max-width:600px){
+ .epilogue .cover-image{object-position:center 24%}
+ .epilogue .epilogue-gem{width:77px;height:77px}
+}
+@media(max-height:590px){
+ .epilogue .epilogue-gem{width:57px;height:57px}
+}
