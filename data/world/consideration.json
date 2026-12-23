@@ -4,6 +4,51 @@
   "notice": "아래 드림을 메인/서브로 하시는 분과는 연결하지 않습니다.",
   "entries": [
     {
+      "name": "J",
+      "category": "제타 @도파민중독자님",
+      "gem": "jellyfish"
+    },
+    {
+      "name": "신진영",
+      "category": "제타 @도파민중독자님",
+      "gem": "pearl"
+    },
+    {
+      "name": "연도진",
+      "category": "제타 @도파민중독자님",
+      "gem": "shell"
+    },
+    {
+      "name": "은현우",
+      "category": "제타 @도파민중독자님",
+      "gem": "conch"
+    },
+    {
+      "name": "김선우",
+      "category": "제타 @도파민중독자님",
+      "gem": "jellyfish"
+    },
+    {
+      "name": "백시은",
+      "category": "제타 @도파민중독자님",
+      "gem": "pearl"
+    },
+    {
+      "name": "박윤호",
+      "category": "제타 @도파민중독자님",
+      "gem": "shell"
+    },
+    {
+      "name": "설지혁",
+      "category": "제타 @도파민중독자님",
+      "gem": "conch"
+    },
+    {
+      "name": "남리온",
+      "category": "제타 @도파민중독자님",
+      "gem": "jellyfish"
+    },
+    {
       "name": "위스퍼",
       "category": "FEARLESS",
       "gem": "pearl"
@@ -152,6 +197,11 @@
       "name": "한지호",
       "category": "제타 @칠팔님",
       "gem": "conch"
+    },
+    {
+      "name": "지우연",
+      "category": "제타 @아히님",
+      "gem": "shell"
     },
     {
       "name": "비아",
