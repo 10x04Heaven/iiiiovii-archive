@@ -49,16 +49,6 @@
       "gem": "jellyfish"
     },
     {
-      "name": "위스퍼",
-      "category": "FEARLESS",
-      "gem": "pearl"
-    },
-    {
-      "name": "헤이즈",
-      "category": "FEARLESS",
-      "gem": "conch"
-    },
-    {
       "name": "이달비",
       "category": "괴수토벌부대",
       "gem": "shell"
@@ -121,6 +111,16 @@
     {
       "name": "강이현",
       "category": "아스란",
+      "gem": "conch"
+    },
+    {
+      "name": "위스퍼",
+      "category": "FEARLESS",
+      "gem": "pearl"
+    },
+    {
+      "name": "헤이즈",
+      "category": "FEARLESS",
       "gem": "conch"
     },
     {
