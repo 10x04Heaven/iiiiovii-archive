@@ -159,6 +159,11 @@
       "gem": "conch"
     },
     {
+      "name": "신더",
+      "category": "신이 저물어가는 세계(",
+      "gem": "pearl"
+    },
+    {
       "name": "도희",
       "category": "신이 저물어가는 세계",
       "gem": "shell"
@@ -217,6 +222,16 @@
       "name": "지연우",
       "category": "캔비 @SINAHEE님",
       "gem": "shell"
+    },
+    {
+      "name": "정연후",
+      "category": "로판(플랫폼)",
+      "gem": "conch"
+    },
+    {
+      "name": "서비",
+      "category": "로판(플랫폼)",
+      "gem": "jellyfish"
     }
   ]
 }
