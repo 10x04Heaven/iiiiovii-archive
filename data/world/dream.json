@@ -7,17 +7,17 @@
     {
       "first_name": "DEMIAN",
       "last_name": "WINSLOW",
-      "image": "/uploads/world-dream-demian.webp",
+      "image": "/uploads/world-dream-demian-v2.webp",
       "alt": "오스카 린델 — 흰색 제복 차림의 인물"
     },
     {
       "first_name": "EDGAR",
       "last_name": "WINSLOW",
-      "image": "/uploads/world-dream-edgar.webp",
+      "image": "/uploads/world-dream-edgar-v2.webp",
       "alt": "에드가 윈슬로 — 흰색 제복 차림의 인물"
     }
   ],
-  "feature_image": "/uploads/world-dream-couple-main-v3.webp",
+  "feature_image": "/uploads/world-dream-couple-main-v5.webp",
   "feature_alt": "오스카와 에드가가 보석으로 꾸며진 옷을 입고 포옹하는 모습",
   "quote": "개자식, 빌어먹을 자식. 역겹고 더러운 사내 새끼. \n내가 저딴 놈을 사랑할 리 없잖아.\n그런데 어째서.",
   "love_phrase": "You son of a I love",
@@ -25,7 +25,7 @@
   "singles": [
     {
       "name": "DEMIAN",
-      "image": "/uploads/world-dream-single-4.webp",
+      "image": "/uploads/world-dream-single-6.webp",
       "alt": "오스카가 책상에서 팔을 괴고 올려다보는 모습"
     },
     {
