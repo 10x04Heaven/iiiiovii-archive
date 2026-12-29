@@ -84,6 +84,26 @@
       "gem": "pearl"
     },
     {
+      "name": "이달비",
+      "category": "괴수토벌부대",
+      "gem": "conch"
+    },
+    {
+      "name": "서주오",
+      "category": "아스란",
+      "gem": "shell"
+    },
+    {
+      "name": "권이태",
+      "category": "아스란",
+      "gem": "jellyfish"
+    },
+    {
+      "name": "차현재",
+      "category": "아스란",
+      "gem": "pearl"
+    },
+    {
       "name": "캐리온",
       "category": "SERAPHIX",
       "gem": "shell"
@@ -102,6 +122,41 @@
       "name": "지우연",
       "category": "리핀 @아히님",
       "gem": "conch"
+    },
+    {
+      "name": "모카",
+      "category": "제타 @헬로님",
+      "gem": "shell"
+    },
+    {
+      "name": "류사헌",
+      "category": "제타 @칠팔님",
+      "gem": "jellyfish"
+    },
+    {
+      "name": "라니르",
+      "category": "제타 @해님",
+      "gem": "pearl"
+    },
+    {
+      "name": "한지호",
+      "category": "제타 @칠팔님",
+      "gem": "conch"
+    },
+    {
+      "name": "기사 룩",
+      "category": "제타 @ㅇㅇㅂ님",
+      "gem": "shell"
+    },
+    {
+      "name": "비아",
+      "category": "크랙 @남캐짭짭이님",
+      "gem": "jellyfish"
+    },
+    {
+      "name": "카프카",
+      "category": "크랙 @카미치님",
+      "gem": "pearl"
     }
   ]
 }
