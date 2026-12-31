@@ -104,6 +104,11 @@
       "gem": "pearl"
     },
     {
+      "name": "백청우",
+      "category": "아스란",
+      "gem": "conch"
+    },
+    {
       "name": "캐리온",
       "category": "SERAPHIX",
       "gem": "shell"
@@ -157,6 +162,11 @@
       "name": "카프카",
       "category": "크랙 @카미치님",
       "gem": "pearl"
+    },
+    {
+      "name": "박 희태",
+      "category": "제타 @FORWIN00님",
+      "gem": "conch"
     }
   ]
 }
